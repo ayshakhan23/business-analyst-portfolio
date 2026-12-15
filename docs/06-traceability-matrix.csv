@@ -1,0 +1,12 @@
+Objective,Requirement,Description,User Story,Test Case,Status
+OBJ-1,FR-01,Login with library card,US-01,TC-01,Ready for UAT
+OBJ-1;OBJ-2,FR-02,Live availability across branches,US-01,TC-02,Ready for UAT
+OBJ-2,FR-03,Prevent double-bookings,US-01,TC-03,Ready for UAT
+OBJ-1,FR-04,Instant confirmation,US-02,TC-04,Ready for UAT
+OBJ-3,FR-05,24-hour reminder,US-03,TC-05,Ready for UAT
+OBJ-3,FR-06,Online cancellation releases room,US-03,TC-06,Ready for UAT
+OBJ-5,FR-07,Staff assisted booking,US-04,TC-07,Ready for UAT
+OBJ-2,FR-08,Configurable booking rules,US-05,TC-08,Release 2
+OBJ-4,FR-10,Usage reporting and export,US-06,TC-09,Release 2
+OBJ-5,NFR-01,WCAG 2.2 AA accessibility,All,TC-10,Ready for UAT
+OBJ-5,NFR-03,Privacy compliance,All,TC-11,Ready for UAT

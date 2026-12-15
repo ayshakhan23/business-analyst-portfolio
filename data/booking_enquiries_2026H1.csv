@@ -1,0 +1,1801 @@
+enquiry_id,date,branch,channel,room_type,days_to_confirm,staff_minutes,outcome
+BK11293,2026-01-05,Belconnen,Phone,Meeting room,3.0,5,Confirmed
+BK11738,2026-01-05,City,Walk-in,Community hall,0.3,3,Confirmed
+BK10772,2026-01-05,Woden,Walk-in,Community hall,0.3,15,Confirmed
+BK11236,2026-01-05,Belconnen,Phone,Study pod,2.5,8,No-show
+BK10844,2026-01-05,Belconnen,Walk-in,Meeting room,1.2,9,Confirmed
+BK10900,2026-01-05,City,Email,Study pod,4.2,13,Confirmed
+BK11621,2026-01-05,Woden,Email,Meeting room,4.4,12,Confirmed
+BK11408,2026-01-05,Tuggeranong,Email,Meeting room,4.6,5,Confirmed
+BK10845,2026-01-05,Belconnen,Email,Meeting room,4.0,9,Confirmed
+BK11481,2026-01-05,City,Phone,Study pod,3.4,8,Confirmed
+BK10380,2026-01-05,City,Phone,Meeting room,0.7,14,No-show
+BK11549,2026-01-05,Gungahlin,Email,Study pod,3.0,12,Confirmed
+BK11487,2026-01-05,City,Phone,Meeting room,4.0,8,Confirmed
+BK11762,2026-01-06,Belconnen,Phone,Meeting room,2.4,14,Cancelled
+BK10464,2026-01-06,Woden,Email,Meeting room,3.5,6,Confirmed
+BK10706,2026-01-06,Woden,Web form,Meeting room,2.9,7,No-show
+BK10302,2026-01-06,City,Walk-in,Meeting room,1.5,7,Confirmed
+BK11174,2026-01-06,Tuggeranong,Phone,Study pod,3.3,12,Confirmed
+BK11189,2026-01-06,City,Email,Computer lab,3.0,6,Double-booked
+BK11069,2026-01-06,Woden,Email,Community hall,3.3,7,Confirmed
+BK10574,2026-01-06,Gungahlin,Email,Computer lab,2.3,8,Double-booked
+BK10103,2026-01-06,Woden,Phone,Study pod,3.4,12,Cancelled
+BK11278,2026-01-06,Belconnen,Phone,Community hall,2.3,9,Confirmed
+BK11531,2026-01-06,City,Walk-in,Study pod,1.0,7,Cancelled
+BK10789,2026-01-07,Belconnen,Phone,Study pod,2.4,9,Double-booked
+BK11681,2026-01-07,Belconnen,Walk-in,Study pod,2.9,10,Confirmed
+BK10800,2026-01-07,Belconnen,Web form,Study pod,3.5,3,Confirmed
+BK11037,2026-01-07,Gungahlin,Email,Study pod,2.9,7,Confirmed
+BK10838,2026-01-07,City,Email,Community hall,4.0,14,Confirmed
+BK10409,2026-01-07,Tuggeranong,Web form,Meeting room,2.5,13,Confirmed
+BK10888,2026-01-07,Gungahlin,Walk-in,Study pod,0.5,7,Confirmed
+BK11120,2026-01-07,Gungahlin,Email,Study pod,3.8,6,No-show
+BK10232,2026-01-08,Woden,Phone,Meeting room,1.9,6,Confirmed
+BK10414,2026-01-08,Belconnen,Phone,Meeting room,2.2,9,Confirmed
+BK10299,2026-01-08,City,Walk-in,Community hall,0.8,12,Cancelled
+BK11623,2026-01-08,City,Email,Meeting room,3.2,8,Cancelled
+BK10539,2026-01-08,Belconnen,Web form,Community hall,4.1,5,Cancelled
+BK11365,2026-01-08,Gungahlin,Phone,Meeting room,3.4,13,Confirmed
+BK10477,2026-01-08,Belconnen,Walk-in,Meeting room,1.6,8,Confirmed
+BK11593,2026-01-08,Woden,Web form,Study pod,1.3,7,No-show
+BK11166,2026-01-08,Woden,Email,Meeting room,3.4,6,Confirmed
+BK11651,2026-01-08,City,Email,Community hall,3.8,9,Confirmed
+BK11528,2026-01-08,Woden,Email,Computer lab,2.9,8,No-show
+BK10169,2026-01-09,City,Phone,Meeting room,1.9,7,Confirmed
+BK11782,2026-01-09,Gungahlin,Phone,Meeting room,1.3,11,Confirmed
+BK11179,2026-01-09,Belconnen,Phone,Meeting room,1.8,13,Confirmed
+BK11398,2026-01-09,Gungahlin,Phone,Study pod,2.4,11,Confirmed
+BK10453,2026-01-09,City,Phone,Computer lab,3.1,10,Confirmed
+BK10368,2026-01-09,Gungahlin,Email,Study pod,2.7,3,Confirmed
+BK10271,2026-01-09,Woden,Walk-in,Meeting room,1.2,4,Cancelled
+BK11743,2026-01-09,Tuggeranong,Walk-in,Community hall,0.9,10,Confirmed
+BK10820,2026-01-09,Woden,Phone,Meeting room,3.5,11,Confirmed
+BK10428,2026-01-09,Gungahlin,Phone,Community hall,1.2,10,Confirmed
+BK10829,2026-01-10,Belconnen,Phone,Meeting room,4.2,12,Cancelled
+BK11299,2026-01-10,City,Email,Meeting room,4.3,13,Confirmed
+BK11535,2026-01-10,City,Web form,Community hall,2.3,6,Confirmed
+BK10384,2026-01-10,Gungahlin,Web form,Community hall,4.2,12,Confirmed
+BK10786,2026-01-10,Woden,Email,Community hall,3.0,6,Confirmed
+BK11589,2026-01-10,Woden,Email,Community hall,3.4,16,Confirmed
+BK10137,2026-01-10,City,Phone,Study pod,3.6,14,Confirmed
+BK11492,2026-01-10,Woden,Phone,Computer lab,3.3,7,Confirmed
+BK11445,2026-01-11,City,Phone,Meeting room,2.6,8,Confirmed
+BK10969,2026-01-11,Woden,Walk-in,Meeting room,0.9,7,Confirmed
+BK10116,2026-01-11,City,Email,Meeting room,2.5,7,Confirmed
+BK11682,2026-01-11,City,Phone,Community hall,4.3,16,Confirmed
+BK10662,2026-01-11,Woden,Web form,Meeting room,2.5,5,Double-booked
+BK11265,2026-01-11,City,Phone,Study pod,1.2,7,Confirmed
+BK10843,2026-01-11,City,Web form,Study pod,2.7,10,Confirmed
+BK10146,2026-01-11,City,Phone,Computer lab,1.1,9,Confirmed
+BK10327,2026-01-11,Tuggeranong,Email,Study pod,3.4,6,Confirmed
+BK10869,2026-01-12,Belconnen,Walk-in,Meeting room,0.6,7,Confirmed
+BK11239,2026-01-12,City,Walk-in,Meeting room,0.3,7,Double-booked
+BK10055,2026-01-12,Gungahlin,Web form,Community hall,2.8,8,Cancelled
+BK11451,2026-01-12,Woden,Walk-in,Study pod,1.4,5,Confirmed
+BK10816,2026-01-12,Woden,Phone,Meeting room,2.8,12,Confirmed
+BK10561,2026-01-12,Gungahlin,Email,Meeting room,4.4,5,Confirmed
+BK11018,2026-01-12,Tuggeranong,Email,Meeting room,3.5,8,Confirmed
+BK11098,2026-01-12,Belconnen,Walk-in,Study pod,1.5,18,Confirmed
+BK10901,2026-01-12,City,Email,Meeting room,3.8,13,No-show
+BK10249,2026-01-12,Tuggeranong,Web form,Meeting room,2.1,4,Confirmed
+BK10810,2026-01-13,Tuggeranong,Walk-in,Study pod,1.0,6,Cancelled
+BK11109,2026-01-13,Gungahlin,Email,Community hall,4.5,9,Confirmed
+BK11525,2026-01-13,Tuggeranong,Walk-in,Community hall,1.2,6,Confirmed
+BK11517,2026-01-13,City,Email,Community hall,3.3,8,Cancelled
+BK11462,2026-01-13,Tuggeranong,Email,Study pod,3.1,10,Confirmed
+BK11269,2026-01-13,City,Email,Community hall,3.2,9,Confirmed
+BK11780,2026-01-13,Belconnen,Walk-in,Community hall,2.6,15,Confirmed
+BK10573,2026-01-13,Gungahlin,Email,Study pod,2.9,9,Confirmed
+BK10351,2026-01-13,City,Phone,Community hall,3.6,14,No-show
+BK10396,2026-01-13,City,Phone,Meeting room,2.6,14,Confirmed
+BK11285,2026-01-13,City,Phone,Community hall,1.8,12,Confirmed
+BK10583,2026-01-14,City,Phone,Meeting room,2.3,12,Confirmed
+BK11652,2026-01-14,Woden,Email,Meeting room,4.2,11,Confirmed
+BK10545,2026-01-14,Woden,Email,Computer lab,3.0,8,Confirmed
+BK10847,2026-01-14,Tuggeranong,Email,Community hall,3.2,13,Confirmed
+BK10698,2026-01-14,Gungahlin,Walk-in,Community hall,0.3,10,Confirmed
+BK10886,2026-01-14,Belconnen,Phone,Meeting room,1.6,6,Confirmed
+BK10897,2026-01-14,Tuggeranong,Phone,Meeting room,3.1,11,Confirmed
+BK11641,2026-01-14,City,Email,Meeting room,3.0,7,Confirmed
+BK11463,2026-01-14,Belconnen,Web form,Meeting room,3.8,5,Confirmed
+BK11452,2026-01-14,Belconnen,Phone,Study pod,1.4,14,Confirmed
+BK10149,2026-01-15,Belconnen,Phone,Study pod,3.4,11,Confirmed
+BK11266,2026-01-15,Belconnen,Web form,Meeting room,1.8,13,Confirmed
+BK10857,2026-01-15,Tuggeranong,Web form,Study pod,1.6,5,Confirmed
+BK11025,2026-01-15,Gungahlin,Phone,Computer lab,3.8,8,Confirmed
+BK10541,2026-01-15,Woden,Phone,Meeting room,2.4,12,Double-booked
+BK11350,2026-01-15,Tuggeranong,Email,Computer lab,2.0,11,Confirmed
+BK11614,2026-01-15,City,Phone,Study pod,3.0,11,Confirmed
+BK11135,2026-01-15,Belconnen,Walk-in,Study pod,0.3,7,Confirmed
+BK11020,2026-01-15,Woden,Email,Study pod,4.8,6,Double-booked
+BK10035,2026-01-16,Belconnen,Phone,Meeting room,3.4,12,Confirmed
+BK11469,2026-01-16,Belconnen,Email,Community hall,3.2,11,Confirmed
+BK10278,2026-01-16,Gungahlin,Phone,Meeting room,1.7,7,Confirmed
+BK10618,2026-01-16,City,Phone,Meeting room,2.6,11,Confirmed
+BK11410,2026-01-16,Belconnen,Web form,Computer lab,3.2,5,Confirmed
+BK11455,2026-01-16,City,Walk-in,Study pod,0.8,4,Confirmed
+BK11768,2026-01-17,Tuggeranong,Email,Meeting room,3.5,9,Confirmed
+BK11034,2026-01-17,City,Walk-in,Community hall,1.4,9,Cancelled
+BK10517,2026-01-17,City,Email,Study pod,3.1,7,Confirmed
+BK10044,2026-01-17,Belconnen,Email,Meeting room,3.2,5,Confirmed
+BK10898,2026-01-17,Tuggeranong,Email,Study pod,4.0,3,Confirmed
+BK10386,2026-01-17,City,Phone,Meeting room,3.7,11,Double-booked
+BK11361,2026-01-17,Gungahlin,Web form,Meeting room,3.7,7,Confirmed
+BK11054,2026-01-18,Belconnen,Web form,Study pod,3.0,4,No-show
+BK10068,2026-01-18,Gungahlin,Email,Study pod,2.9,12,Cancelled
+BK11252,2026-01-18,Tuggeranong,Walk-in,Community hall,2.4,5,Confirmed
+BK10658,2026-01-18,Woden,Email,Study pod,2.8,5,Confirmed
+BK11214,2026-01-18,Belconnen,Phone,Meeting room,3.6,10,Confirmed
+BK11021,2026-01-18,Woden,Phone,Meeting room,2.5,12,Confirmed
+BK10126,2026-01-19,Belconnen,Web form,Community hall,2.8,4,Confirmed
+BK11587,2026-01-19,City,Walk-in,Meeting room,2.1,8,Confirmed
+BK11095,2026-01-19,Woden,Walk-in,Study pod,0.3,8,Confirmed
+BK11570,2026-01-19,Tuggeranong,Email,Computer lab,2.3,8,Confirmed
+BK10438,2026-01-19,Gungahlin,Walk-in,Study pod,1.4,13,Confirmed
+BK11026,2026-01-19,Tuggeranong,Phone,Meeting room,3.7,16,Double-booked
+BK10216,2026-01-19,City,Phone,Meeting room,2.3,14,Confirmed
+BK10195,2026-01-20,City,Phone,Study pod,1.8,7,Confirmed
+BK10880,2026-01-20,Gungahlin,Phone,Meeting room,3.0,13,Confirmed
+BK10245,2026-01-20,Belconnen,Phone,Meeting room,4.1,14,Confirmed
+BK11360,2026-01-20,Tuggeranong,Email,Study pod,2.8,5,Confirmed
+BK11255,2026-01-20,Woden,Walk-in,Study pod,3.4,7,Confirmed
+BK10727,2026-01-20,Tuggeranong,Phone,Meeting room,1.9,3,Confirmed
+BK10677,2026-01-20,Tuggeranong,Walk-in,Meeting room,0.3,6,Double-booked
+BK10279,2026-01-20,Tuggeranong,Phone,Study pod,3.6,9,No-show
+BK10006,2026-01-20,Tuggeranong,Email,Study pod,5.1,4,No-show
+BK10752,2026-01-20,City,Phone,Meeting room,3.7,7,Confirmed
+BK11327,2026-01-20,Woden,Phone,Meeting room,1.8,10,No-show
+BK11121,2026-01-20,Woden,Phone,Meeting room,3.1,13,Confirmed
+BK10430,2026-01-20,Belconnen,Walk-in,Community hall,1.6,14,Confirmed
+BK11530,2026-01-21,Tuggeranong,Walk-in,Meeting room,0.6,10,Confirmed
+BK11632,2026-01-21,City,Email,Community hall,3.2,6,Confirmed
+BK11542,2026-01-21,Belconnen,Phone,Community hall,2.2,11,No-show
+BK10358,2026-01-21,City,Email,Meeting room,3.5,11,Confirmed
+BK10909,2026-01-21,City,Phone,Community hall,3.8,10,Confirmed
+BK10580,2026-01-21,Woden,Email,Meeting room,2.0,11,Confirmed
+BK10171,2026-01-21,Belconnen,Email,Meeting room,2.3,10,No-show
+BK10000,2026-01-21,Gungahlin,Email,Meeting room,4.4,13,Confirmed
+BK10132,2026-01-21,Belconnen,Email,Meeting room,5.5,6,Confirmed
+BK10825,2026-01-21,Belconnen,Phone,Meeting room,3.8,6,Confirmed
+BK10694,2026-01-21,Gungahlin,Walk-in,Computer lab,1.2,3,Cancelled
+BK10032,2026-01-21,Woden,Phone,Study pod,3.3,12,Confirmed
+BK11720,2026-01-21,Belconnen,Walk-in,Study pod,1.2,11,Confirmed
+BK10790,2026-01-22,Woden,Walk-in,Meeting room,1.1,10,Confirmed
+BK10699,2026-01-22,Woden,Phone,Study pod,0.3,10,Confirmed
+BK10375,2026-01-22,Tuggeranong,Phone,Study pod,2.8,9,Confirmed
+BK10950,2026-01-22,City,Phone,Meeting room,2.9,8,Confirmed
+BK10976,2026-01-22,Belconnen,Phone,Meeting room,3.0,13,Cancelled
+BK10086,2026-01-22,Gungahlin,Phone,Study pod,2.4,6,Confirmed
+BK10217,2026-01-22,Tuggeranong,Walk-in,Study pod,2.6,8,Confirmed
+BK10009,2026-01-22,Woden,Phone,Meeting room,1.8,13,Confirmed
+BK11689,2026-01-22,Woden,Phone,Study pod,2.8,8,Confirmed
+BK10673,2026-01-22,City,Walk-in,Meeting room,3.1,7,Confirmed
+BK10242,2026-01-22,Gungahlin,Walk-in,Community hall,0.3,13,Confirmed
+BK11435,2026-01-23,City,Email,Study pod,4.3,12,Double-booked
+BK11737,2026-01-23,City,Phone,Study pod,2.1,12,Confirmed
+BK11358,2026-01-23,Belconnen,Phone,Study pod,2.0,11,Confirmed
+BK11787,2026-01-23,City,Email,Computer lab,3.0,17,Double-booked
+BK11449,2026-01-23,Belconnen,Phone,Study pod,2.3,9,No-show
+BK10257,2026-01-23,City,Phone,Computer lab,2.3,8,Confirmed
+BK10579,2026-01-23,City,Email,Community hall,4.9,8,No-show
+BK10890,2026-01-23,Gungahlin,Walk-in,Study pod,0.3,10,Confirmed
+BK11288,2026-01-23,Tuggeranong,Phone,Community hall,2.7,13,Confirmed
+BK10587,2026-01-23,Belconnen,Email,Study pod,4.8,10,No-show
+BK10515,2026-01-24,Gungahlin,Walk-in,Meeting room,0.6,10,No-show
+BK11165,2026-01-24,Belconnen,Web form,Study pod,2.5,10,Confirmed
+BK10479,2026-01-24,Woden,Email,Computer lab,3.0,14,Confirmed
+BK10817,2026-01-24,City,Email,Computer lab,4.6,10,Confirmed
+BK10459,2026-01-24,Belconnen,Phone,Community hall,3.1,14,Confirmed
+BK11729,2026-01-24,City,Phone,Study pod,1.9,7,Confirmed
+BK11271,2026-01-24,City,Phone,Community hall,2.8,10,Double-booked
+BK10582,2026-01-24,City,Email,Study pod,3.3,11,Double-booked
+BK11226,2026-01-24,Woden,Phone,Study pod,2.0,12,Confirmed
+BK10309,2026-01-24,Gungahlin,Phone,Study pod,2.3,12,Confirmed
+BK10170,2026-01-24,Woden,Walk-in,Meeting room,2.0,10,Confirmed
+BK10321,2026-01-24,Gungahlin,Phone,Meeting room,3.2,12,Confirmed
+BK11483,2026-01-25,Belconnen,Phone,Meeting room,2.3,10,Confirmed
+BK10500,2026-01-25,Gungahlin,Email,Meeting room,2.1,15,Cancelled
+BK11488,2026-01-25,City,Walk-in,Computer lab,1.7,7,No-show
+BK11320,2026-01-25,City,Phone,Study pod,3.2,11,Confirmed
+BK11465,2026-01-25,City,Email,Meeting room,2.2,15,Confirmed
+BK10872,2026-01-25,Belconnen,Email,Meeting room,4.4,10,Confirmed
+BK10807,2026-01-25,Gungahlin,Phone,Meeting room,2.3,11,Confirmed
+BK11578,2026-01-25,City,Phone,Meeting room,3.8,9,Confirmed
+BK11537,2026-01-25,Tuggeranong,Email,Meeting room,3.6,6,Confirmed
+BK10119,2026-01-25,Tuggeranong,Email,Study pod,3.3,11,Confirmed
+BK11215,2026-01-25,Belconnen,Web form,Meeting room,2.9,12,Confirmed
+BK11156,2026-01-26,Gungahlin,Web form,Computer lab,2.5,8,No-show
+BK10723,2026-01-26,Belconnen,Phone,Meeting room,2.4,16,Confirmed
+BK10725,2026-01-26,Woden,Walk-in,Study pod,0.3,8,Confirmed
+BK10945,2026-01-26,Gungahlin,Email,Meeting room,3.7,11,Confirmed
+BK10862,2026-01-26,Tuggeranong,Phone,Meeting room,2.1,17,Confirmed
+BK10364,2026-01-26,Belconnen,Email,Study pod,3.3,7,Confirmed
+BK10496,2026-01-26,Woden,Email,Meeting room,3.4,11,Confirmed
+BK10312,2026-01-26,Gungahlin,Email,Study pod,4.2,10,No-show
+BK11019,2026-01-26,Belconnen,Web form,Study pod,1.8,8,No-show
+BK10777,2026-01-26,Tuggeranong,Email,Community hall,2.3,13,Confirmed
+BK11342,2026-01-26,City,Phone,Meeting room,2.4,12,Confirmed
+BK10197,2026-01-26,City,Walk-in,Study pod,1.5,8,Confirmed
+BK10537,2026-01-26,City,Email,Meeting room,4.1,9,Confirmed
+BK11049,2026-01-26,City,Web form,Study pod,2.1,11,Cancelled
+BK10782,2026-01-27,Gungahlin,Walk-in,Computer lab,1.9,8,Confirmed
+BK11237,2026-01-27,Woden,Walk-in,Study pod,1.8,10,Confirmed
+BK10385,2026-01-27,Belconnen,Web form,Community hall,1.7,11,Confirmed
+BK10783,2026-01-27,Woden,Phone,Meeting room,2.7,12,No-show
+BK10417,2026-01-27,Woden,Phone,Study pod,3.5,9,Confirmed
+BK11618,2026-01-27,Tuggeranong,Email,Community hall,2.2,5,Confirmed
+BK10873,2026-01-27,Belconnen,Web form,Study pod,2.4,6,Confirmed
+BK10435,2026-01-27,Gungahlin,Walk-in,Meeting room,1.1,7,Cancelled
+BK11604,2026-01-27,City,Phone,Study pod,2.6,10,No-show
+BK11609,2026-01-27,Woden,Email,Study pod,3.0,8,Confirmed
+BK10156,2026-01-27,Woden,Web form,Computer lab,4.6,3,Confirmed
+BK10433,2026-01-28,City,Web form,Meeting room,3.0,11,Confirmed
+BK10704,2026-01-28,Tuggeranong,Phone,Meeting room,1.6,7,Confirmed
+BK10944,2026-01-28,City,Phone,Computer lab,2.2,13,Confirmed
+BK11629,2026-01-28,Tuggeranong,Email,Meeting room,3.3,8,Confirmed
+BK10413,2026-01-28,Woden,Phone,Computer lab,3.0,14,Confirmed
+BK10220,2026-01-28,Tuggeranong,Email,Study pod,4.7,8,Confirmed
+BK11775,2026-01-28,Woden,Email,Community hall,3.1,7,Confirmed
+BK10017,2026-01-28,Tuggeranong,Phone,Meeting room,3.1,10,Confirmed
+BK11004,2026-01-28,City,Email,Community hall,3.5,12,Confirmed
+BK10073,2026-01-28,City,Web form,Meeting room,2.9,9,Confirmed
+BK10758,2026-01-28,City,Phone,Study pod,2.6,13,Confirmed
+BK10442,2026-01-29,Tuggeranong,Email,Study pod,4.8,7,Confirmed
+BK11341,2026-01-29,Gungahlin,Phone,Meeting room,1.5,9,Confirmed
+BK10669,2026-01-29,Belconnen,Email,Meeting room,3.5,9,Confirmed
+BK10822,2026-01-29,City,Walk-in,Community hall,2.3,11,Confirmed
+BK10947,2026-01-29,Belconnen,Email,Meeting room,2.4,12,No-show
+BK10603,2026-01-29,Tuggeranong,Email,Study pod,2.8,8,Confirmed
+BK11357,2026-01-29,Tuggeranong,Walk-in,Study pod,0.3,8,Confirmed
+BK11644,2026-01-29,Gungahlin,Email,Study pod,3.1,9,No-show
+BK10328,2026-01-30,Woden,Web form,Community hall,1.2,6,Confirmed
+BK10305,2026-01-30,Gungahlin,Phone,Community hall,2.6,10,Confirmed
+BK11527,2026-01-30,City,Email,Meeting room,3.2,5,Confirmed
+BK10720,2026-01-30,Tuggeranong,Phone,Meeting room,3.5,11,Double-booked
+BK11089,2026-01-30,Gungahlin,Phone,Study pod,4.1,8,Confirmed
+BK10619,2026-01-30,Belconnen,Phone,Study pod,4.0,8,No-show
+BK10768,2026-01-30,Belconnen,Phone,Computer lab,2.3,15,Confirmed
+BK10240,2026-01-30,Tuggeranong,Phone,Meeting room,2.9,12,Double-booked
+BK11186,2026-01-30,Tuggeranong,Phone,Meeting room,3.7,10,Confirmed
+BK10681,2026-01-30,Tuggeranong,Phone,Meeting room,2.4,12,Confirmed
+BK10117,2026-01-30,Woden,Walk-in,Study pod,1.5,9,Cancelled
+BK11444,2026-01-30,Belconnen,Walk-in,Meeting room,0.9,11,Confirmed
+BK10099,2026-01-30,Gungahlin,Phone,Meeting room,4.1,14,Confirmed
+BK10461,2026-01-30,Tuggeranong,Phone,Meeting room,0.6,13,Confirmed
+BK10974,2026-01-31,Gungahlin,Web form,Study pod,3.2,8,Cancelled
+BK10833,2026-01-31,City,Phone,Meeting room,2.2,11,Confirmed
+BK10527,2026-01-31,City,Phone,Meeting room,2.5,12,Confirmed
+BK10521,2026-01-31,Gungahlin,Email,Community hall,3.3,10,Confirmed
+BK11611,2026-01-31,Gungahlin,Phone,Meeting room,2.7,11,Confirmed
+BK11606,2026-01-31,Woden,Web form,Computer lab,2.7,9,Double-booked
+BK11062,2026-01-31,City,Email,Meeting room,2.5,6,Confirmed
+BK10255,2026-01-31,Belconnen,Phone,Study pod,2.5,15,Confirmed
+BK10407,2026-01-31,Woden,Email,Meeting room,3.9,3,Confirmed
+BK10751,2026-01-31,Woden,Phone,Meeting room,1.7,7,Confirmed
+BK10456,2026-01-31,City,Email,Community hall,2.3,11,Confirmed
+BK10923,2026-01-31,Gungahlin,Email,Meeting room,3.1,3,Confirmed
+BK10356,2026-02-01,Woden,Walk-in,Study pod,2.0,10,Confirmed
+BK10937,2026-02-01,City,Email,Meeting room,2.8,9,Confirmed
+BK11574,2026-02-01,City,Phone,Community hall,0.9,13,Confirmed
+BK11676,2026-02-01,Gungahlin,Email,Community hall,3.4,12,Confirmed
+BK11536,2026-02-01,Belconnen,Email,Computer lab,2.2,11,Cancelled
+BK11523,2026-02-01,City,Phone,Community hall,3.4,12,Confirmed
+BK10181,2026-02-01,City,Web form,Meeting room,4.1,5,Confirmed
+BK10535,2026-02-01,City,Web form,Meeting room,2.7,7,Confirmed
+BK11045,2026-02-01,Gungahlin,Web form,Meeting room,2.3,7,Confirmed
+BK11103,2026-02-01,City,Email,Computer lab,2.6,6,Confirmed
+BK11480,2026-02-01,Gungahlin,Walk-in,Study pod,1.0,4,Confirmed
+BK10389,2026-02-01,Tuggeranong,Email,Computer lab,3.2,4,Cancelled
+BK10960,2026-02-01,City,Email,Study pod,3.8,3,Confirmed
+BK11697,2026-02-01,Gungahlin,Phone,Meeting room,3.1,7,Cancelled
+BK10272,2026-02-01,City,Phone,Meeting room,3.1,9,No-show
+BK10883,2026-02-02,Gungahlin,Phone,Meeting room,2.7,8,Confirmed
+BK10749,2026-02-02,Gungahlin,Walk-in,Community hall,0.4,12,No-show
+BK11228,2026-02-02,City,Phone,Computer lab,1.1,15,No-show
+BK10936,2026-02-02,Gungahlin,Phone,Community hall,2.5,16,Confirmed
+BK10532,2026-02-02,Woden,Phone,Meeting room,1.4,11,Confirmed
+BK10846,2026-02-02,Belconnen,Walk-in,Community hall,2.1,12,Confirmed
+BK11405,2026-02-02,City,Phone,Computer lab,3.2,8,Confirmed
+BK11654,2026-02-02,Tuggeranong,Phone,Study pod,1.5,11,Confirmed
+BK10057,2026-02-02,Gungahlin,Email,Community hall,4.5,9,Confirmed
+BK11694,2026-02-03,Belconnen,Phone,Meeting room,2.0,13,Confirmed
+BK11777,2026-02-03,City,Walk-in,Study pod,1.2,8,Confirmed
+BK11555,2026-02-03,City,Email,Meeting room,3.5,9,Confirmed
+BK10349,2026-02-03,City,Web form,Community hall,3.3,5,No-show
+BK10286,2026-02-03,City,Phone,Meeting room,2.8,10,Confirmed
+BK10177,2026-02-03,Belconnen,Email,Meeting room,3.3,13,Double-booked
+BK11075,2026-02-03,Belconnen,Phone,Meeting room,2.0,14,Confirmed
+BK11486,2026-02-03,City,Web form,Meeting room,2.9,5,Confirmed
+BK10082,2026-02-03,Woden,Walk-in,Community hall,1.9,9,No-show
+BK11077,2026-02-04,City,Web form,Study pod,1.9,9,Confirmed
+BK10040,2026-02-04,City,Phone,Meeting room,2.4,10,Confirmed
+BK10702,2026-02-04,Woden,Email,Meeting room,4.9,13,No-show
+BK10531,2026-02-04,City,Email,Community hall,3.9,8,Double-booked
+BK10622,2026-02-04,Gungahlin,Web form,Study pod,4.6,8,No-show
+BK11595,2026-02-04,Belconnen,Email,Meeting room,1.4,7,Confirmed
+BK11192,2026-02-04,Woden,Email,Study pod,3.9,12,Double-booked
+BK10466,2026-02-04,City,Phone,Meeting room,3.1,10,No-show
+BK10167,2026-02-04,Woden,Email,Meeting room,3.4,11,Confirmed
+BK10186,2026-02-04,City,Walk-in,Meeting room,0.3,10,No-show
+BK11636,2026-02-04,City,Walk-in,Computer lab,2.9,8,Confirmed
+BK10684,2026-02-04,City,Email,Meeting room,2.5,12,Confirmed
+BK11432,2026-02-05,Belconnen,Walk-in,Meeting room,2.0,10,No-show
+BK10258,2026-02-05,City,Email,Meeting room,3.2,9,Confirmed
+BK10543,2026-02-05,City,Phone,Meeting room,1.6,12,Confirmed
+BK10261,2026-02-05,Tuggeranong,Email,Study pod,4.8,9,Confirmed
+BK11031,2026-02-05,Tuggeranong,Email,Community hall,3.2,10,No-show
+BK11615,2026-02-05,Woden,Walk-in,Community hall,2.3,4,Confirmed
+BK10410,2026-02-05,Belconnen,Phone,Meeting room,2.5,11,Confirmed
+BK10907,2026-02-05,City,Email,Meeting room,5.5,6,No-show
+BK10703,2026-02-05,Tuggeranong,Walk-in,Study pod,1.2,8,No-show
+BK11701,2026-02-06,Gungahlin,Email,Study pod,3.9,14,Confirmed
+BK10760,2026-02-06,Belconnen,Phone,Study pod,4.5,9,Cancelled
+BK11404,2026-02-06,Tuggeranong,Email,Study pod,3.9,9,Confirmed
+BK10391,2026-02-06,Tuggeranong,Email,Meeting room,2.2,12,Confirmed
+BK10348,2026-02-06,Tuggeranong,Web form,Meeting room,3.6,6,Confirmed
+BK10229,2026-02-06,Gungahlin,Web form,Study pod,3.2,6,Confirmed
+BK10660,2026-02-06,Belconnen,Web form,Computer lab,2.6,4,Confirmed
+BK11105,2026-02-06,City,Web form,Study pod,3.0,8,Cancelled
+BK10250,2026-02-06,City,Phone,Meeting room,3.2,11,Confirmed
+BK11173,2026-02-06,City,Walk-in,Study pod,2.4,6,Double-booked
+BK11344,2026-02-07,Belconnen,Phone,Study pod,1.1,6,Confirmed
+BK11797,2026-02-07,Belconnen,Phone,Study pod,3.1,6,Confirmed
+BK10468,2026-02-07,City,Phone,Meeting room,2.6,10,Confirmed
+BK10911,2026-02-07,Belconnen,Email,Community hall,4.2,14,Confirmed
+BK11662,2026-02-07,Woden,Walk-in,Meeting room,0.5,10,Confirmed
+BK10022,2026-02-07,Belconnen,Email,Community hall,1.9,10,Confirmed
+BK11638,2026-02-07,Woden,Phone,Meeting room,3.1,11,Confirmed
+BK10563,2026-02-07,Belconnen,Phone,Meeting room,2.7,10,Double-booked
+BK10634,2026-02-07,Belconnen,Phone,Community hall,3.8,7,Confirmed
+BK11431,2026-02-07,Woden,Phone,Meeting room,3.5,14,Confirmed
+BK11325,2026-02-08,Tuggeranong,Phone,Meeting room,3.6,10,Confirmed
+BK11533,2026-02-08,Gungahlin,Phone,Meeting room,2.5,11,Confirmed
+BK10071,2026-02-08,Gungahlin,Phone,Community hall,3.8,15,Confirmed
+BK10252,2026-02-08,City,Phone,Meeting room,1.8,6,Confirmed
+BK11522,2026-02-08,Belconnen,Walk-in,Meeting room,2.2,5,Confirmed
+BK11177,2026-02-08,Tuggeranong,Phone,Study pod,3.1,9,No-show
+BK10522,2026-02-08,Gungahlin,Email,Community hall,3.8,7,Confirmed
+BK11650,2026-02-08,City,Email,Community hall,2.7,4,Confirmed
+BK11114,2026-02-09,Belconnen,Phone,Study pod,2.3,14,Confirmed
+BK11112,2026-02-09,Woden,Phone,Meeting room,3.5,15,Confirmed
+BK10397,2026-02-09,Belconnen,Phone,Study pod,2.6,6,Confirmed
+BK10542,2026-02-09,Tuggeranong,Phone,Meeting room,3.0,17,Confirmed
+BK11769,2026-02-09,City,Email,Meeting room,3.9,10,Double-booked
+BK10887,2026-02-09,Belconnen,Email,Meeting room,3.8,9,Confirmed
+BK10992,2026-02-09,City,Email,Meeting room,4.1,9,No-show
+BK10051,2026-02-09,Gungahlin,Phone,Study pod,3.8,12,Double-booked
+BK10837,2026-02-10,Woden,Phone,Study pod,1.7,16,Confirmed
+BK10008,2026-02-10,City,Phone,Community hall,2.3,12,Confirmed
+BK11795,2026-02-10,Belconnen,Phone,Community hall,2.5,5,Confirmed
+BK10871,2026-02-10,City,Walk-in,Computer lab,1.3,10,Confirmed
+BK10425,2026-02-10,City,Walk-in,Meeting room,0.8,7,Confirmed
+BK11703,2026-02-10,City,Walk-in,Meeting room,2.9,10,Cancelled
+BK10338,2026-02-10,City,Phone,Meeting room,2.6,13,Cancelled
+BK11084,2026-02-10,Woden,Email,Community hall,2.9,13,Confirmed
+BK10223,2026-02-10,Woden,Phone,Study pod,2.2,10,Confirmed
+BK10101,2026-02-10,Belconnen,Email,Computer lab,3.2,10,Confirmed
+BK10652,2026-02-10,City,Phone,Study pod,3.4,13,Cancelled
+BK11786,2026-02-10,Gungahlin,Phone,Study pod,2.0,7,Confirmed
+BK11363,2026-02-10,Woden,Phone,Community hall,2.8,8,Confirmed
+BK10663,2026-02-10,Woden,Web form,Study pod,2.9,5,Cancelled
+BK11473,2026-02-11,City,Phone,Computer lab,2.5,10,Confirmed
+BK10734,2026-02-11,City,Web form,Community hall,2.6,7,Confirmed
+BK11739,2026-02-11,Belconnen,Phone,Study pod,1.5,10,Cancelled
+BK11744,2026-02-12,City,Phone,Meeting room,2.1,18,Confirmed
+BK11071,2026-02-12,Tuggeranong,Web form,Meeting room,3.4,8,Confirmed
+BK11709,2026-02-12,City,Phone,Community hall,2.4,10,Confirmed
+BK10902,2026-02-13,Woden,Phone,Meeting room,4.0,12,Double-booked
+BK11394,2026-02-13,City,Phone,Meeting room,2.1,9,Confirmed
+BK10963,2026-02-13,Woden,Email,Community hall,4.3,5,Confirmed
+BK10141,2026-02-13,Belconnen,Email,Meeting room,3.0,13,Confirmed
+BK11581,2026-02-13,Belconnen,Phone,Meeting room,2.4,12,Confirmed
+BK11354,2026-02-13,Gungahlin,Web form,Meeting room,2.9,7,Confirmed
+BK10362,2026-02-14,City,Phone,Meeting room,2.1,11,Confirmed
+BK11256,2026-02-14,Tuggeranong,Phone,Meeting room,2.4,10,Confirmed
+BK11502,2026-02-15,City,Walk-in,Study pod,0.3,7,Confirmed
+BK11511,2026-02-15,Belconnen,Web form,Community hall,2.3,8,Confirmed
+BK10077,2026-02-15,Woden,Phone,Meeting room,2.6,14,Confirmed
+BK11544,2026-02-15,Gungahlin,Email,Study pod,4.0,9,No-show
+BK10325,2026-02-15,City,Web form,Study pod,1.5,10,Confirmed
+BK10566,2026-02-15,City,Email,Study pod,2.5,3,Confirmed
+BK11478,2026-02-15,Woden,Phone,Meeting room,1.3,11,No-show
+BK10411,2026-02-15,City,Web form,Study pod,2.9,5,Cancelled
+BK10031,2026-02-15,City,Phone,Meeting room,2.6,8,Confirmed
+BK10975,2026-02-15,Tuggeranong,Walk-in,Meeting room,1.2,4,Cancelled
+BK10485,2026-02-16,City,Phone,Meeting room,2.7,12,No-show
+BK11385,2026-02-16,Tuggeranong,Phone,Meeting room,2.9,14,Cancelled
+BK10636,2026-02-16,Woden,Walk-in,Meeting room,0.3,12,Confirmed
+BK10625,2026-02-16,Gungahlin,Phone,Meeting room,1.7,5,Confirmed
+BK11290,2026-02-16,Tuggeranong,Phone,Community hall,3.5,12,Confirmed
+BK11287,2026-02-16,Belconnen,Email,Community hall,4.3,11,Confirmed
+BK11111,2026-02-16,City,Phone,Community hall,2.7,14,Confirmed
+BK10147,2026-02-16,City,Walk-in,Meeting room,0.3,7,Cancelled
+BK10718,2026-02-16,City,Web form,Meeting room,3.0,9,No-show
+BK11655,2026-02-16,Gungahlin,Email,Meeting room,2.3,12,Confirmed
+BK10565,2026-02-17,City,Email,Study pod,2.6,12,No-show
+BK11307,2026-02-17,City,Email,Community hall,4.6,9,Cancelled
+BK11608,2026-02-17,Tuggeranong,Email,Meeting room,3.6,9,Confirmed
+BK10592,2026-02-17,Woden,Email,Meeting room,4.6,6,Confirmed
+BK11264,2026-02-17,Belconnen,Walk-in,Study pod,1.9,12,No-show
+BK11401,2026-02-17,Woden,Walk-in,Meeting room,1.4,13,Confirmed
+BK10853,2026-02-17,Woden,Walk-in,Study pod,0.6,7,Confirmed
+BK10831,2026-02-17,City,Phone,Community hall,3.9,11,Confirmed
+BK11046,2026-02-17,City,Phone,Computer lab,3.6,14,Confirmed
+BK10383,2026-02-17,Gungahlin,Email,Meeting room,4.3,16,Confirmed
+BK10096,2026-02-17,Woden,Email,Study pod,4.4,10,Confirmed
+BK10188,2026-02-17,City,Email,Community hall,2.3,11,No-show
+BK10326,2026-02-17,City,Email,Meeting room,2.7,8,Confirmed
+BK11541,2026-02-17,Gungahlin,Phone,Meeting room,2.8,13,Confirmed
+BK10509,2026-02-17,City,Walk-in,Study pod,2.1,5,Confirmed
+BK10988,2026-02-18,Woden,Walk-in,Study pod,0.8,12,Confirmed
+BK10830,2026-02-18,City,Web form,Community hall,1.6,7,Confirmed
+BK10118,2026-02-18,Belconnen,Phone,Study pod,3.5,8,Confirmed
+BK11106,2026-02-18,Woden,Email,Meeting room,3.2,8,Confirmed
+BK10856,2026-02-18,Belconnen,Phone,Study pod,3.2,16,Confirmed
+BK11012,2026-02-18,Tuggeranong,Web form,Study pod,3.1,8,Confirmed
+BK11514,2026-02-18,Woden,Email,Meeting room,2.7,14,Confirmed
+BK11453,2026-02-18,Belconnen,Email,Meeting room,4.1,7,No-show
+BK10314,2026-02-18,City,Phone,Study pod,3.2,11,Confirmed
+BK11505,2026-02-18,Gungahlin,Phone,Study pod,3.1,15,Confirmed
+BK11785,2026-02-18,City,Walk-in,Study pod,2.1,8,Confirmed
+BK11123,2026-02-18,City,Phone,Study pod,1.4,12,Confirmed
+BK11708,2026-02-18,Tuggeranong,Email,Meeting room,3.4,12,Confirmed
+BK11250,2026-02-18,Belconnen,Email,Meeting room,3.4,6,Confirmed
+BK10924,2026-02-19,Woden,Walk-in,Computer lab,1.2,10,Confirmed
+BK11412,2026-02-19,Gungahlin,Phone,Study pod,2.1,9,Confirmed
+BK10567,2026-02-19,Gungahlin,Phone,Meeting room,2.2,5,Confirmed
+BK10482,2026-02-19,Belconnen,Email,Meeting room,3.1,10,Confirmed
+BK10507,2026-02-19,City,Phone,Study pod,2.3,13,Confirmed
+BK11562,2026-02-19,City,Phone,Meeting room,3.4,8,Confirmed
+BK10616,2026-02-19,Gungahlin,Phone,Study pod,2.1,8,Confirmed
+BK10345,2026-02-20,Tuggeranong,Phone,Meeting room,2.7,13,Confirmed
+BK10932,2026-02-20,Woden,Email,Study pod,4.2,9,Confirmed
+BK10918,2026-02-20,Belconnen,Email,Meeting room,1.7,12,Confirmed
+BK10695,2026-02-20,Tuggeranong,Email,Computer lab,3.1,10,Confirmed
+BK11659,2026-02-20,Gungahlin,Phone,Computer lab,2.7,16,Cancelled
+BK11561,2026-02-20,Tuggeranong,Email,Study pod,2.9,10,Confirmed
+BK11424,2026-02-20,Tuggeranong,Phone,Study pod,3.0,12,Confirmed
+BK11306,2026-02-20,Belconnen,Walk-in,Community hall,1.5,4,Cancelled
+BK11501,2026-02-21,Gungahlin,Walk-in,Meeting room,0.3,9,Confirmed
+BK11178,2026-02-21,City,Phone,Community hall,2.2,11,Confirmed
+BK10379,2026-02-21,City,Email,Meeting room,4.4,7,Confirmed
+BK11296,2026-02-21,City,Phone,Study pod,3.5,10,Confirmed
+BK10210,2026-02-21,Gungahlin,Phone,Community hall,1.9,10,Cancelled
+BK10208,2026-02-21,Tuggeranong,Web form,Meeting room,3.5,3,Confirmed
+BK11700,2026-02-22,Gungahlin,Phone,Study pod,3.1,13,Confirmed
+BK11428,2026-02-22,Gungahlin,Email,Community hall,3.4,8,Confirmed
+BK11620,2026-02-22,Gungahlin,Phone,Meeting room,2.6,10,No-show
+BK11458,2026-02-22,Belconnen,Web form,Study pod,2.0,3,Double-booked
+BK11122,2026-02-22,Woden,Phone,Study pod,3.1,3,Confirmed
+BK11010,2026-02-22,Tuggeranong,Phone,Meeting room,1.6,7,Confirmed
+BK10617,2026-02-22,City,Web form,Community hall,4.4,7,Confirmed
+BK11672,2026-02-22,Woden,Walk-in,Meeting room,2.0,9,Confirmed
+BK10508,2026-02-22,City,Walk-in,Community hall,1.0,6,Cancelled
+BK10291,2026-02-22,Gungahlin,Phone,Meeting room,3.1,7,No-show
+BK11260,2026-02-22,Belconnen,Email,Meeting room,3.6,8,Double-booked
+BK10205,2026-02-22,Woden,Walk-in,Meeting room,2.4,9,Confirmed
+BK10504,2026-02-23,Tuggeranong,Phone,Meeting room,1.7,13,Confirmed
+BK10778,2026-02-23,Tuggeranong,Walk-in,Meeting room,1.0,6,Cancelled
+BK10215,2026-02-23,City,Phone,Meeting room,2.2,18,Cancelled
+BK11639,2026-02-23,Gungahlin,Email,Study pod,3.1,9,Confirmed
+BK10889,2026-02-23,City,Phone,Computer lab,3.5,6,Cancelled
+BK10743,2026-02-23,Belconnen,Phone,Meeting room,1.5,11,Confirmed
+BK10949,2026-02-24,Tuggeranong,Walk-in,Study pod,1.1,8,Confirmed
+BK11793,2026-02-24,City,Web form,Computer lab,3.5,3,Confirmed
+BK10280,2026-02-24,Woden,Walk-in,Meeting room,1.0,8,No-show
+BK10038,2026-02-24,Gungahlin,Web form,Meeting room,3.0,7,Confirmed
+BK11490,2026-02-24,City,Email,Meeting room,3.6,10,Confirmed
+BK10142,2026-02-24,Belconnen,Email,Study pod,4.6,21,Confirmed
+BK10110,2026-02-24,City,Email,Community hall,2.6,13,Confirmed
+BK10412,2026-02-24,Gungahlin,Email,Meeting room,2.0,8,Confirmed
+BK11191,2026-02-24,Woden,Walk-in,Meeting room,0.3,10,Confirmed
+BK11321,2026-02-24,City,Email,Community hall,3.6,9,Cancelled
+BK10813,2026-02-25,Tuggeranong,Web form,Study pod,2.7,10,Cancelled
+BK11027,2026-02-25,City,Walk-in,Meeting room,1.6,8,Confirmed
+BK10533,2026-02-25,City,Phone,Study pod,1.5,12,Confirmed
+BK11208,2026-02-25,Woden,Phone,Meeting room,2.3,16,Confirmed
+BK10151,2026-02-25,Belconnen,Phone,Community hall,3.9,15,Confirmed
+BK10572,2026-02-25,Woden,Phone,Study pod,3.5,8,Cancelled
+BK10298,2026-02-25,Tuggeranong,Phone,Community hall,2.6,8,Confirmed
+BK10313,2026-02-25,Gungahlin,Phone,Computer lab,2.4,11,Confirmed
+BK11550,2026-02-25,Belconnen,Email,Study pod,3.9,6,Confirmed
+BK11409,2026-02-25,Woden,Web form,Meeting room,2.5,8,Confirmed
+BK11381,2026-02-25,City,Phone,Meeting room,2.3,9,Confirmed
+BK10398,2026-02-25,City,Walk-in,Computer lab,2.6,9,Confirmed
+BK10840,2026-02-26,Tuggeranong,Phone,Meeting room,1.6,10,Cancelled
+BK11482,2026-02-26,Gungahlin,Phone,Community hall,1.1,8,Confirmed
+BK10449,2026-02-26,City,Phone,Study pod,1.8,8,Confirmed
+BK11229,2026-02-26,Tuggeranong,Phone,Meeting room,1.5,10,Confirmed
+BK10494,2026-02-26,Woden,Walk-in,Study pod,0.4,9,Confirmed
+BK10659,2026-02-26,Woden,Walk-in,Meeting room,1.8,7,Confirmed
+BK10480,2026-02-26,Tuggeranong,Email,Computer lab,2.9,13,Cancelled
+BK10341,2026-02-26,Tuggeranong,Phone,Study pod,3.4,10,Confirmed
+BK10095,2026-02-26,Woden,Email,Computer lab,4.6,7,Double-booked
+BK10854,2026-02-26,City,Phone,Computer lab,2.4,10,Confirmed
+BK11560,2026-02-26,Tuggeranong,Walk-in,Study pod,0.5,11,No-show
+BK11113,2026-02-27,City,Email,Study pod,4.3,10,Confirmed
+BK11337,2026-02-27,Gungahlin,Phone,Study pod,3.0,11,Confirmed
+BK11580,2026-02-27,City,Email,Meeting room,2.5,5,No-show
+BK10795,2026-02-27,Gungahlin,Email,Study pod,3.5,7,Confirmed
+BK11450,2026-02-27,City,Phone,Meeting room,3.3,11,Confirmed
+BK10270,2026-02-27,Belconnen,Phone,Study pod,2.5,13,Double-booked
+BK11645,2026-02-27,Tuggeranong,Phone,Study pod,3.5,10,Confirmed
+BK10153,2026-02-27,Belconnen,Phone,Meeting room,2.4,7,No-show
+BK10418,2026-02-27,City,Walk-in,Computer lab,0.4,6,No-show
+BK10801,2026-02-28,Woden,Web form,Study pod,4.3,3,Confirmed
+BK11399,2026-02-28,Tuggeranong,Walk-in,Meeting room,1.8,7,Confirmed
+BK10637,2026-02-28,Tuggeranong,Walk-in,Meeting room,0.3,10,Confirmed
+BK11600,2026-02-28,Belconnen,Phone,Study pod,1.7,10,Confirmed
+BK11315,2026-02-28,Woden,Phone,Community hall,2.7,18,No-show
+BK10352,2026-02-28,Woden,Phone,Community hall,3.8,9,Confirmed
+BK10970,2026-02-28,Belconnen,Phone,Study pod,1.5,8,Confirmed
+BK10441,2026-02-28,City,Walk-in,Meeting room,1.5,7,Confirmed
+BK10262,2026-02-28,City,Walk-in,Computer lab,1.3,8,Confirmed
+BK11402,2026-02-28,Woden,Email,Meeting room,3.9,10,Confirmed
+BK11238,2026-02-28,Belconnen,Walk-in,Computer lab,1.4,6,Confirmed
+BK11475,2026-02-28,Woden,Phone,Meeting room,1.9,7,Confirmed
+BK11366,2026-02-28,City,Walk-in,Community hall,1.1,9,Confirmed
+BK10306,2026-02-28,Woden,Email,Study pod,2.9,9,No-show
+BK10189,2026-02-28,City,Email,Community hall,4.4,10,Confirmed
+BK10927,2026-02-28,Woden,Email,Community hall,3.9,10,Confirmed
+BK11104,2026-03-01,City,Phone,Study pod,2.5,12,Confirmed
+BK11390,2026-03-01,City,Web form,Computer lab,2.7,8,Confirmed
+BK11185,2026-03-01,City,Phone,Meeting room,2.5,8,Confirmed
+BK10225,2026-03-01,Woden,Email,Meeting room,2.9,10,Confirmed
+BK11154,2026-03-01,Woden,Phone,Meeting room,2.5,11,Double-booked
+BK10135,2026-03-01,Woden,Email,Meeting room,3.6,8,Confirmed
+BK10951,2026-03-01,City,Web form,Study pod,3.9,13,Double-booked
+BK11461,2026-03-02,City,Phone,Meeting room,2.5,8,Confirmed
+BK10238,2026-03-02,City,Phone,Meeting room,1.4,8,Confirmed
+BK10525,2026-03-02,Gungahlin,Phone,Study pod,4.2,12,Double-booked
+BK10748,2026-03-02,Belconnen,Web form,Meeting room,1.9,6,Double-booked
+BK11059,2026-03-02,City,Email,Meeting room,2.8,3,No-show
+BK10332,2026-03-02,City,Phone,Study pod,2.1,10,Confirmed
+BK10087,2026-03-02,Woden,Phone,Computer lab,2.5,11,Cancelled
+BK10399,2026-03-02,City,Phone,Community hall,0.3,8,Confirmed
+BK11778,2026-03-02,Gungahlin,Walk-in,Community hall,0.6,12,Confirmed
+BK11603,2026-03-03,Belconnen,Walk-in,Community hall,0.3,16,Confirmed
+BK10798,2026-03-03,Belconnen,Web form,Meeting room,3.5,8,Double-booked
+BK10446,2026-03-03,Gungahlin,Email,Study pod,3.0,8,Confirmed
+BK10987,2026-03-03,Tuggeranong,Phone,Meeting room,2.0,6,Cancelled
+BK10337,2026-03-03,City,Email,Meeting room,3.3,6,Confirmed
+BK11585,2026-03-03,City,Phone,Community hall,3.8,10,Confirmed
+BK11013,2026-03-03,Gungahlin,Email,Meeting room,3.1,9,Confirmed
+BK11176,2026-03-03,City,Web form,Meeting room,4.0,8,No-show
+BK10967,2026-03-03,City,Phone,Meeting room,2.8,13,No-show
+BK11033,2026-03-03,Woden,Walk-in,Meeting room,0.8,3,Confirmed
+BK10367,2026-03-03,City,Web form,Meeting room,2.0,8,Confirmed
+BK10553,2026-03-03,Belconnen,Web form,Meeting room,1.8,5,Confirmed
+BK11575,2026-03-03,City,Phone,Study pod,2.3,10,Confirmed
+BK10747,2026-03-03,Gungahlin,Walk-in,Meeting room,1.3,11,Confirmed
+BK10308,2026-03-03,City,Phone,Study pod,2.8,9,Confirmed
+BK10524,2026-03-04,City,Phone,Study pod,1.3,16,Double-booked
+BK10402,2026-03-04,Tuggeranong,Walk-in,Meeting room,0.3,7,Confirmed
+BK10606,2026-03-04,City,Walk-in,Meeting room,1.6,5,Confirmed
+BK11438,2026-03-04,Gungahlin,Email,Study pod,2.6,7,No-show
+BK10166,2026-03-04,Belconnen,Phone,Community hall,4.2,10,Confirmed
+BK11434,2026-03-04,Woden,Email,Meeting room,2.0,9,Cancelled
+BK11526,2026-03-04,Woden,Phone,Meeting room,1.6,10,Confirmed
+BK10320,2026-03-04,Belconnen,Phone,Community hall,3.8,13,Confirmed
+BK11755,2026-03-04,Belconnen,Web form,Computer lab,2.3,9,No-show
+BK11403,2026-03-04,Belconnen,Email,Community hall,3.5,8,Confirmed
+BK10594,2026-03-04,Belconnen,Email,Computer lab,4.6,12,No-show
+BK11503,2026-03-04,Woden,Web form,Meeting room,2.9,13,Confirmed
+BK11094,2026-03-05,Woden,Email,Study pod,1.5,7,Cancelled
+BK10065,2026-03-05,Tuggeranong,Email,Study pod,4.0,6,Confirmed
+BK10645,2026-03-05,Woden,Phone,Community hall,2.7,11,Confirmed
+BK11248,2026-03-05,Tuggeranong,Walk-in,Computer lab,1.9,13,Confirmed
+BK11387,2026-03-05,Woden,Walk-in,Meeting room,3.7,8,Double-booked
+BK10631,2026-03-05,City,Phone,Meeting room,3.5,6,Confirmed
+BK11029,2026-03-06,Gungahlin,Email,Community hall,3.9,3,No-show
+BK10253,2026-03-06,Tuggeranong,Phone,Study pod,2.6,12,Confirmed
+BK10293,2026-03-06,Woden,Web form,Computer lab,3.9,8,Confirmed
+BK11144,2026-03-06,Tuggeranong,Web form,Study pod,3.2,3,Cancelled
+BK11493,2026-03-06,Gungahlin,Phone,Computer lab,1.5,8,Confirmed
+BK11513,2026-03-06,City,Email,Study pod,2.9,9,Confirmed
+BK11776,2026-03-06,Woden,Email,Meeting room,2.1,4,Cancelled
+BK10737,2026-03-06,Belconnen,Web form,Meeting room,2.8,3,Double-booked
+BK11068,2026-03-06,Woden,Email,Meeting room,3.1,9,Confirmed
+BK10486,2026-03-06,Gungahlin,Walk-in,Study pod,1.1,11,Confirmed
+BK11510,2026-03-06,Gungahlin,Email,Community hall,3.6,14,Confirmed
+BK10168,2026-03-06,Tuggeranong,Phone,Community hall,2.2,8,Confirmed
+BK10076,2026-03-06,Woden,Email,Community hall,3.2,11,Confirmed
+BK11159,2026-03-07,City,Phone,Community hall,2.0,12,Confirmed
+BK11770,2026-03-07,Tuggeranong,Email,Study pod,5.2,9,No-show
+BK11175,2026-03-07,Belconnen,Email,Computer lab,4.5,6,Confirmed
+BK11781,2026-03-07,Woden,Walk-in,Meeting room,0.8,5,Confirmed
+BK11141,2026-03-07,Woden,Walk-in,Community hall,2.6,4,Confirmed
+BK10370,2026-03-07,City,Web form,Study pod,3.1,9,Confirmed
+BK10626,2026-03-07,Belconnen,Phone,Study pod,3.5,12,Confirmed
+BK10198,2026-03-07,Woden,Walk-in,Study pod,1.0,7,Confirmed
+BK11329,2026-03-08,Tuggeranong,Email,Community hall,1.5,4,Confirmed
+BK11646,2026-03-08,Gungahlin,Web form,Community hall,1.9,7,Confirmed
+BK11710,2026-03-08,Belconnen,Web form,Meeting room,3.7,11,Confirmed
+BK11356,2026-03-08,City,Web form,Study pod,2.3,7,Confirmed
+BK11792,2026-03-08,Tuggeranong,Walk-in,Computer lab,1.6,11,Confirmed
+BK11371,2026-03-08,Woden,Email,Meeting room,1.3,11,Confirmed
+BK10196,2026-03-08,Tuggeranong,Phone,Study pod,3.6,11,Confirmed
+BK10990,2026-03-08,City,Phone,Meeting room,2.9,7,Confirmed
+BK11756,2026-03-09,City,Phone,Study pod,3.2,12,No-show
+BK10267,2026-03-09,City,Email,Study pod,4.5,6,Confirmed
+BK10138,2026-03-09,Belconnen,Email,Meeting room,2.6,11,Confirmed
+BK11235,2026-03-09,City,Email,Computer lab,4.3,7,Confirmed
+BK11362,2026-03-09,City,Email,Study pod,2.4,7,Confirmed
+BK11382,2026-03-09,Gungahlin,Phone,Community hall,2.1,9,No-show
+BK10978,2026-03-09,City,Email,Study pod,2.8,8,Confirmed
+BK11311,2026-03-09,City,Email,Meeting room,3.7,11,Confirmed
+BK11591,2026-03-09,City,Phone,Meeting room,2.1,9,Cancelled
+BK11406,2026-03-09,Gungahlin,Email,Study pod,3.5,8,Confirmed
+BK10043,2026-03-10,Gungahlin,Phone,Study pod,1.5,19,Cancelled
+BK10764,2026-03-11,Gungahlin,Web form,Meeting room,4.6,7,Double-booked
+BK10997,2026-03-11,City,Phone,Meeting room,3.9,4,Confirmed
+BK11684,2026-03-11,Gungahlin,Phone,Meeting room,3.0,11,Confirmed
+BK11571,2026-03-11,Belconnen,Walk-in,Meeting room,0.3,6,No-show
+BK11698,2026-03-11,City,Web form,Study pod,3.2,10,Confirmed
+BK10193,2026-03-11,Woden,Phone,Community hall,3.1,12,Confirmed
+BK10520,2026-03-11,City,Walk-in,Computer lab,0.5,10,Confirmed
+BK11051,2026-03-12,Woden,Phone,Meeting room,3.3,11,Confirmed
+BK10627,2026-03-12,Gungahlin,Email,Meeting room,2.8,4,Cancelled
+BK10062,2026-03-12,City,Phone,Meeting room,3.6,6,Confirmed
+BK10629,2026-03-12,City,Phone,Computer lab,1.6,16,Double-booked
+BK10052,2026-03-12,Gungahlin,Phone,Meeting room,1.9,15,Confirmed
+BK11137,2026-03-12,City,Phone,Community hall,2.3,9,Confirmed
+BK10745,2026-03-12,Belconnen,Email,Study pod,3.3,11,Cancelled
+BK10392,2026-03-12,Tuggeranong,Email,Study pod,3.9,9,Confirmed
+BK10200,2026-03-12,Belconnen,Phone,Computer lab,2.6,13,No-show
+BK10300,2026-03-12,Gungahlin,Email,Study pod,4.6,10,Confirmed
+BK11359,2026-03-12,Gungahlin,Email,Meeting room,2.8,8,Confirmed
+BK11772,2026-03-12,Woden,Phone,Study pod,3.5,9,Confirmed
+BK10908,2026-03-13,City,Phone,Meeting room,2.1,14,Confirmed
+BK10021,2026-03-13,Gungahlin,Walk-in,Study pod,2.3,8,Confirmed
+BK10575,2026-03-13,Gungahlin,Email,Meeting room,3.8,14,No-show
+BK10067,2026-03-13,Woden,Phone,Meeting room,2.6,13,Confirmed
+BK10331,2026-03-13,City,Email,Meeting room,3.2,10,Confirmed
+BK11150,2026-03-13,Belconnen,Web form,Computer lab,3.0,7,Confirmed
+BK11267,2026-03-13,City,Email,Study pod,3.2,5,Confirmed
+BK11043,2026-03-13,Woden,Phone,Study pod,3.4,10,Double-booked
+BK11270,2026-03-13,Tuggeranong,Phone,Community hall,1.6,9,Confirmed
+BK10373,2026-03-14,Gungahlin,Email,Study pod,4.3,3,Double-booked
+BK10769,2026-03-14,Tuggeranong,Walk-in,Study pod,0.9,12,Confirmed
+BK10497,2026-03-14,City,Web form,Study pod,2.3,11,Confirmed
+BK11771,2026-03-14,City,Email,Meeting room,3.4,13,Confirmed
+BK10912,2026-03-14,Woden,Walk-in,Meeting room,0.6,9,No-show
+BK11717,2026-03-14,City,Walk-in,Study pod,1.1,6,Confirmed
+BK11747,2026-03-14,Belconnen,Walk-in,Computer lab,0.3,7,Confirmed
+BK11284,2026-03-15,Belconnen,Email,Meeting room,4.0,3,Confirmed
+BK11158,2026-03-15,Gungahlin,Phone,Meeting room,1.1,7,Confirmed
+BK11592,2026-03-15,City,Phone,Study pod,3.1,9,Confirmed
+BK10633,2026-03-15,City,Walk-in,Study pod,0.3,5,Confirmed
+BK11467,2026-03-15,Belconnen,Phone,Meeting room,3.7,10,Confirmed
+BK11016,2026-03-15,Gungahlin,Email,Meeting room,4.0,12,Confirmed
+BK10757,2026-03-15,Tuggeranong,Walk-in,Study pod,0.4,7,Confirmed
+BK10378,2026-03-15,Woden,Walk-in,Meeting room,1.5,9,Confirmed
+BK10187,2026-03-15,Tuggeranong,Walk-in,Study pod,1.5,5,No-show
+BK11384,2026-03-16,Woden,Phone,Study pod,3.8,10,Confirmed
+BK10613,2026-03-16,Woden,Walk-in,Computer lab,1.0,7,Confirmed
+BK11760,2026-03-16,Belconnen,Walk-in,Computer lab,0.3,7,Confirmed
+BK11065,2026-03-16,Gungahlin,Phone,Meeting room,1.8,15,Double-booked
+BK10093,2026-03-16,Tuggeranong,Phone,Meeting room,2.2,13,Double-booked
+BK11628,2026-03-16,Gungahlin,Walk-in,Study pod,0.3,13,Confirmed
+BK11753,2026-03-17,Woden,Walk-in,Meeting room,2.1,10,Confirmed
+BK11172,2026-03-17,City,Phone,Meeting room,1.7,5,Confirmed
+BK11693,2026-03-17,Woden,Phone,Study pod,2.4,9,Double-booked
+BK10551,2026-03-17,Woden,Email,Study pod,2.8,9,Confirmed
+BK11093,2026-03-17,City,Phone,Meeting room,2.9,8,Confirmed
+BK11351,2026-03-17,Woden,Walk-in,Community hall,1.9,8,Cancelled
+BK11282,2026-03-17,Woden,Walk-in,Study pod,2.3,8,Confirmed
+BK11477,2026-03-17,Tuggeranong,Email,Meeting room,3.6,7,Confirmed
+BK11773,2026-03-17,City,Email,Meeting room,2.7,3,Confirmed
+BK10808,2026-03-17,Gungahlin,Walk-in,Meeting room,1.7,12,Confirmed
+BK11167,2026-03-18,City,Web form,Computer lab,1.9,3,Confirmed
+BK10439,2026-03-18,Belconnen,Phone,Meeting room,2.1,12,Confirmed
+BK10956,2026-03-18,City,Phone,Meeting room,2.5,12,Double-booked
+BK11665,2026-03-18,City,Phone,Study pod,2.1,15,Confirmed
+BK11319,2026-03-18,Gungahlin,Phone,Study pod,2.7,8,Confirmed
+BK10941,2026-03-19,City,Email,Community hall,2.6,8,Confirmed
+BK10584,2026-03-19,City,Email,Computer lab,2.3,10,Confirmed
+BK11301,2026-03-19,Belconnen,Web form,Study pod,1.0,11,Confirmed
+BK10026,2026-03-19,Gungahlin,Phone,Community hall,2.8,11,Confirmed
+BK10163,2026-03-19,City,Email,Meeting room,3.5,7,Confirmed
+BK10162,2026-03-20,Belconnen,Phone,Study pod,3.6,13,Confirmed
+BK10686,2026-03-20,Woden,Phone,Meeting room,2.6,12,Confirmed
+BK11251,2026-03-20,Tuggeranong,Phone,Meeting room,2.7,12,Cancelled
+BK10372,2026-03-20,Gungahlin,Phone,Study pod,3.2,11,Confirmed
+BK10143,2026-03-20,City,Email,Meeting room,3.5,11,Confirmed
+BK10064,2026-03-20,City,Web form,Meeting room,3.1,3,Confirmed
+BK10959,2026-03-20,City,Phone,Meeting room,3.1,10,No-show
+BK10906,2026-03-20,City,Phone,Meeting room,1.2,7,Confirmed
+BK10961,2026-03-20,Tuggeranong,Web form,Meeting room,2.1,9,Cancelled
+BK11339,2026-03-20,Gungahlin,Email,Meeting room,3.2,11,Confirmed
+BK11130,2026-03-20,Belconnen,Phone,Study pod,3.5,9,Confirmed
+BK11687,2026-03-20,City,Phone,Meeting room,1.6,9,No-show
+BK11494,2026-03-20,City,Email,Study pod,2.7,5,Confirmed
+BK11761,2026-03-20,Belconnen,Phone,Meeting room,3.1,6,Confirmed
+BK10495,2026-03-21,Belconnen,Phone,Meeting room,2.1,13,Confirmed
+BK10623,2026-03-21,Gungahlin,Walk-in,Study pod,1.2,3,Double-booked
+BK10424,2026-03-21,City,Phone,Study pod,1.7,15,Confirmed
+BK11634,2026-03-21,Gungahlin,Web form,Meeting room,2.7,3,No-show
+BK11718,2026-03-21,City,Walk-in,Meeting room,0.6,11,No-show
+BK11224,2026-03-21,City,Phone,Community hall,1.9,9,Confirmed
+BK11484,2026-03-21,Tuggeranong,Phone,Study pod,2.2,8,No-show
+BK10247,2026-03-21,Gungahlin,Walk-in,Study pod,2.1,8,Confirmed
+BK11583,2026-03-21,City,Phone,Meeting room,1.8,8,Confirmed
+BK11042,2026-03-21,Tuggeranong,Phone,Study pod,1.7,3,Cancelled
+BK11190,2026-03-21,City,Phone,Study pod,1.8,5,Confirmed
+BK11479,2026-03-21,Tuggeranong,Email,Study pod,3.2,6,Confirmed
+BK10571,2026-03-21,Woden,Phone,Meeting room,3.8,9,Confirmed
+BK11308,2026-03-21,City,Phone,Meeting room,2.1,13,Confirmed
+BK11677,2026-03-22,City,Walk-in,Meeting room,1.7,3,Confirmed
+BK10164,2026-03-22,Belconnen,Phone,Study pod,3.0,9,Confirmed
+BK10731,2026-03-22,Woden,Walk-in,Computer lab,0.3,8,Confirmed
+BK11184,2026-03-22,Tuggeranong,Email,Study pod,5.0,11,No-show
+BK10928,2026-03-22,Woden,Web form,Computer lab,2.6,3,Double-booked
+BK10971,2026-03-22,Woden,Email,Meeting room,3.9,11,Cancelled
+BK11373,2026-03-22,City,Walk-in,Meeting room,1.5,4,Confirmed
+BK11078,2026-03-22,Gungahlin,Walk-in,Community hall,1.6,6,Cancelled
+BK10274,2026-03-22,Woden,Email,Meeting room,3.6,14,Confirmed
+BK10463,2026-03-22,Gungahlin,Phone,Meeting room,2.6,9,Confirmed
+BK11058,2026-03-23,Tuggeranong,Walk-in,Study pod,1.8,6,Confirmed
+BK10776,2026-03-23,Gungahlin,Walk-in,Study pod,0.4,10,No-show
+BK10953,2026-03-23,City,Walk-in,Meeting room,1.7,4,Confirmed
+BK10499,2026-03-23,Tuggeranong,Phone,Study pod,1.8,7,No-show
+BK11686,2026-03-23,Belconnen,Phone,Community hall,1.7,11,Confirmed
+BK11436,2026-03-23,Woden,Walk-in,Meeting room,0.8,10,Double-booked
+BK11332,2026-03-23,Woden,Phone,Meeting room,2.5,7,Confirmed
+BK10472,2026-03-24,Gungahlin,Phone,Meeting room,1.7,10,Double-booked
+BK10237,2026-03-24,City,Email,Meeting room,4.6,14,Confirmed
+BK10794,2026-03-24,City,Email,Community hall,3.7,5,Confirmed
+BK11740,2026-03-24,City,Walk-in,Study pod,1.7,12,Confirmed
+BK11443,2026-03-24,Belconnen,Phone,Community hall,2.7,6,Confirmed
+BK10632,2026-03-24,City,Email,Meeting room,3.4,10,No-show
+BK10620,2026-03-24,City,Phone,Study pod,1.5,9,Confirmed
+BK10434,2026-03-24,Gungahlin,Web form,Study pod,3.2,5,Confirmed
+BK10406,2026-03-24,Belconnen,Email,Community hall,3.5,3,Confirmed
+BK10546,2026-03-24,Belconnen,Web form,Meeting room,2.0,6,Cancelled
+BK11495,2026-03-24,Woden,Web form,Meeting room,3.3,11,Confirmed
+BK11099,2026-03-24,City,Email,Study pod,4.1,10,Double-booked
+BK10004,2026-03-24,Gungahlin,Web form,Meeting room,2.7,8,Confirmed
+BK11152,2026-03-24,Belconnen,Email,Study pod,2.9,10,Confirmed
+BK10993,2026-03-24,Woden,Phone,Meeting room,1.9,14,Confirmed
+BK11038,2026-03-25,Gungahlin,Phone,Meeting room,3.2,4,Confirmed
+BK10139,2026-03-25,City,Phone,Meeting room,2.7,12,Confirmed
+BK11417,2026-03-25,Tuggeranong,Walk-in,Community hall,0.7,10,Confirmed
+BK10154,2026-03-25,Gungahlin,Phone,Study pod,1.7,15,Confirmed
+BK10755,2026-03-25,Gungahlin,Phone,Community hall,1.9,9,Confirmed
+BK10090,2026-03-25,Gungahlin,Email,Meeting room,3.0,14,Confirmed
+BK10081,2026-03-25,City,Walk-in,Community hall,1.2,10,Confirmed
+BK10297,2026-03-25,City,Email,Study pod,4.7,10,Confirmed
+BK10003,2026-03-25,Gungahlin,Email,Study pod,2.5,9,Confirmed
+BK10353,2026-03-25,Gungahlin,Email,Meeting room,5.6,11,Confirmed
+BK11219,2026-03-26,Belconnen,Phone,Meeting room,3.7,14,Confirmed
+BK10284,2026-03-26,City,Phone,Computer lab,3.8,11,Confirmed
+BK10029,2026-03-26,Tuggeranong,Walk-in,Study pod,0.3,10,Confirmed
+BK10799,2026-03-26,Tuggeranong,Walk-in,Meeting room,2.3,8,Confirmed
+BK11262,2026-03-26,Gungahlin,Phone,Community hall,1.9,9,Confirmed
+BK10934,2026-03-26,Woden,Phone,Community hall,3.3,16,Cancelled
+BK11292,2026-03-26,City,Walk-in,Meeting room,0.9,10,Cancelled
+BK11728,2026-03-26,City,Phone,Study pod,3.0,13,Confirmed
+BK10120,2026-03-26,City,Web form,Meeting room,2.7,11,Cancelled
+BK11183,2026-03-27,Belconnen,Phone,Study pod,2.3,10,Cancelled
+BK11318,2026-03-27,City,Web form,Meeting room,3.6,7,Confirmed
+BK10213,2026-03-27,Woden,Web form,Computer lab,2.7,4,Confirmed
+BK11056,2026-03-27,City,Email,Meeting room,2.7,17,Confirmed
+BK10266,2026-03-27,Belconnen,Walk-in,Study pod,0.4,9,Confirmed
+BK11472,2026-03-27,Tuggeranong,Phone,Study pod,2.4,10,Confirmed
+BK10185,2026-03-27,City,Walk-in,Meeting room,0.3,10,Cancelled
+BK10019,2026-03-27,Woden,Email,Meeting room,3.3,7,Confirmed
+BK10882,2026-03-27,Belconnen,Phone,Community hall,3.9,11,Confirmed
+BK10218,2026-03-27,City,Phone,Study pod,1.8,8,Confirmed
+BK10688,2026-03-27,Belconnen,Phone,Computer lab,2.2,13,Confirmed
+BK10046,2026-03-27,City,Walk-in,Computer lab,1.1,6,Cancelled
+BK11642,2026-03-27,Woden,Phone,Meeting room,1.4,9,Confirmed
+BK11091,2026-03-27,Belconnen,Email,Community hall,4.3,11,Confirmed
+BK10922,2026-03-27,Belconnen,Email,Community hall,4.2,13,Confirmed
+BK10030,2026-03-27,City,Phone,Community hall,1.7,12,Confirmed
+BK10868,2026-03-27,Gungahlin,Phone,Community hall,3.0,7,Double-booked
+BK11330,2026-03-27,Woden,Phone,Study pod,2.1,10,Confirmed
+BK11372,2026-03-27,Belconnen,Walk-in,Meeting room,1.5,3,Confirmed
+BK10536,2026-03-28,Tuggeranong,Phone,Computer lab,1.2,15,Confirmed
+BK10221,2026-03-28,City,Phone,Study pod,3.1,9,Double-booked
+BK10832,2026-03-28,Belconnen,Walk-in,Meeting room,0.8,9,Confirmed
+BK11742,2026-03-28,Tuggeranong,Email,Meeting room,3.0,12,Confirmed
+BK11565,2026-03-28,Woden,Walk-in,Community hall,0.6,7,Confirmed
+BK10505,2026-03-28,Belconnen,Phone,Study pod,2.9,10,Confirmed
+BK11457,2026-03-28,City,Email,Meeting room,3.3,8,Confirmed
+BK10791,2026-03-28,City,Web form,Study pod,2.2,8,Confirmed
+BK11367,2026-03-28,Gungahlin,Email,Community hall,4.0,7,Confirmed
+BK11554,2026-03-29,Gungahlin,Email,Meeting room,3.2,14,Confirmed
+BK10904,2026-03-29,Tuggeranong,Email,Study pod,5.0,7,No-show
+BK10204,2026-03-29,Belconnen,Phone,Meeting room,2.1,14,Confirmed
+BK10646,2026-03-29,Gungahlin,Phone,Computer lab,4.1,10,Confirmed
+BK10334,2026-03-29,Tuggeranong,Phone,Meeting room,4.0,10,Confirmed
+BK10870,2026-03-29,Gungahlin,Email,Meeting room,3.5,5,Confirmed
+BK11519,2026-03-29,Gungahlin,Web form,Computer lab,3.6,5,Confirmed
+BK10113,2026-03-29,City,Web form,Study pod,2.6,11,Confirmed
+BK11212,2026-03-29,Tuggeranong,Phone,Computer lab,2.3,14,Confirmed
+BK10797,2026-03-29,Gungahlin,Walk-in,Meeting room,2.8,12,Confirmed
+BK10915,2026-03-29,Gungahlin,Email,Study pod,4.7,15,Cancelled
+BK10053,2026-03-30,City,Phone,Study pod,2.7,15,Confirmed
+BK10175,2026-03-30,City,Phone,Meeting room,2.8,15,Confirmed
+BK10938,2026-03-30,Gungahlin,Walk-in,Computer lab,0.7,6,Double-booked
+BK10611,2026-03-30,Tuggeranong,Phone,Study pod,3.3,14,Double-booked
+BK10072,2026-03-30,Tuggeranong,Phone,Meeting room,2.3,7,Confirmed
+BK10709,2026-03-30,City,Email,Meeting room,5.2,11,Cancelled
+BK11074,2026-03-30,Gungahlin,Phone,Meeting room,2.5,12,Confirmed
+BK10484,2026-03-30,City,Web form,Meeting room,1.8,6,Confirmed
+BK10230,2026-03-30,Woden,Web form,Meeting room,2.9,13,Confirmed
+BK11247,2026-03-30,City,Web form,Computer lab,3.4,3,Confirmed
+BK10366,2026-03-31,Belconnen,Phone,Meeting room,1.4,12,Confirmed
+BK10108,2026-03-31,City,Walk-in,Meeting room,1.2,12,Confirmed
+BK10276,2026-03-31,Woden,Email,Study pod,4.6,8,No-show
+BK11498,2026-03-31,City,Phone,Community hall,3.7,9,Double-booked
+BK10473,2026-03-31,Tuggeranong,Walk-in,Community hall,2.3,9,Confirmed
+BK11767,2026-03-31,Woden,Phone,Community hall,2.1,6,Confirmed
+BK11101,2026-03-31,City,Email,Meeting room,2.6,5,Confirmed
+BK10123,2026-03-31,Tuggeranong,Email,Computer lab,3.8,5,Double-booked
+BK11430,2026-03-31,Gungahlin,Email,Computer lab,3.4,10,Confirmed
+BK11711,2026-03-31,City,Walk-in,Community hall,0.3,8,Double-booked
+BK11696,2026-03-31,City,Phone,Community hall,3.4,8,Confirmed
+BK10069,2026-03-31,Tuggeranong,Phone,Study pod,3.3,16,Confirmed
+BK10972,2026-04-01,City,Web form,Computer lab,3.0,9,Confirmed
+BK11540,2026-04-01,Gungahlin,Web form,Study pod,2.3,3,Confirmed
+BK11419,2026-04-01,Belconnen,Web form,Meeting room,3.9,5,Cancelled
+BK10973,2026-04-01,Belconnen,Web form,Meeting room,1.6,10,Double-booked
+BK10943,2026-04-01,City,Web form,Community hall,3.6,3,Confirmed
+BK10708,2026-04-01,Woden,Email,Meeting room,4.7,4,Confirmed
+BK11201,2026-04-01,Gungahlin,Phone,Meeting room,3.7,11,Confirmed
+BK11788,2026-04-01,City,Phone,Meeting room,2.9,10,Confirmed
+BK10075,2026-04-01,Belconnen,Email,Meeting room,3.4,6,Confirmed
+BK10289,2026-04-01,Woden,Email,Study pod,4.0,10,Confirmed
+BK10621,2026-04-01,Belconnen,Email,Meeting room,3.8,6,Double-booked
+BK10518,2026-04-01,City,Web form,Study pod,3.5,3,Confirmed
+BK11145,2026-04-02,Woden,Phone,Meeting room,1.9,9,Confirmed
+BK10643,2026-04-02,City,Phone,Computer lab,2.9,11,Confirmed
+BK10275,2026-04-02,Gungahlin,Walk-in,Meeting room,1.2,11,Confirmed
+BK11507,2026-04-02,City,Phone,Community hall,1.7,10,No-show
+BK10784,2026-04-02,Gungahlin,Phone,Meeting room,2.8,11,Confirmed
+BK11798,2026-04-02,Tuggeranong,Phone,Meeting room,2.6,9,Confirmed
+BK11516,2026-04-02,Woden,Phone,Meeting room,3.5,17,Confirmed
+BK11794,2026-04-02,City,Walk-in,Meeting room,1.4,9,Confirmed
+BK11100,2026-04-02,City,Walk-in,Study pod,0.8,6,Confirmed
+BK10767,2026-04-02,Belconnen,Phone,Community hall,2.4,9,No-show
+BK11030,2026-04-03,Tuggeranong,Email,Meeting room,3.5,7,Confirmed
+BK10281,2026-04-03,City,Phone,Computer lab,1.9,12,Cancelled
+BK10728,2026-04-03,Tuggeranong,Phone,Meeting room,2.2,10,Confirmed
+BK10443,2026-04-03,City,Email,Computer lab,4.0,8,Confirmed
+BK10717,2026-04-04,Gungahlin,Email,Meeting room,2.9,8,Confirmed
+BK10251,2026-04-04,Gungahlin,Walk-in,Study pod,2.1,9,Double-booked
+BK10234,2026-04-04,Woden,Web form,Computer lab,2.0,9,Confirmed
+BK11476,2026-04-04,Woden,Walk-in,Community hall,1.2,14,Confirmed
+BK10562,2026-04-04,City,Phone,Meeting room,2.3,10,Confirmed
+BK10650,2026-04-04,City,Phone,Study pod,3.8,10,Confirmed
+BK11119,2026-04-04,Gungahlin,Phone,Meeting room,4.1,6,Confirmed
+BK11115,2026-04-04,Belconnen,Email,Meeting room,3.8,7,No-show
+BK11491,2026-04-04,Gungahlin,Walk-in,Study pod,0.9,8,Confirmed
+BK11017,2026-04-04,Gungahlin,Walk-in,Meeting room,1.7,7,Double-booked
+BK10283,2026-04-04,Woden,Phone,Study pod,2.4,12,Confirmed
+BK11243,2026-04-04,Woden,Walk-in,Computer lab,0.6,4,Confirmed
+BK11548,2026-04-04,City,Email,Meeting room,4.3,15,Double-booked
+BK11518,2026-04-05,Tuggeranong,Phone,Community hall,2.0,7,Confirmed
+BK10404,2026-04-05,Woden,Walk-in,Community hall,1.1,4,Double-booked
+BK11352,2026-04-05,Woden,Phone,Meeting room,0.9,8,Confirmed
+BK11355,2026-04-05,Gungahlin,Email,Community hall,3.6,7,Confirmed
+BK10452,2026-04-05,Belconnen,Phone,Meeting room,2.4,14,Confirmed
+BK10202,2026-04-05,City,Walk-in,Meeting room,0.5,7,Confirmed
+BK10184,2026-04-05,Woden,Web form,Computer lab,1.5,4,Confirmed
+BK11161,2026-04-05,City,Phone,Meeting room,1.9,13,Confirmed
+BK10182,2026-04-05,Woden,Web form,Community hall,3.0,6,Confirmed
+BK10054,2026-04-05,Tuggeranong,Web form,Meeting room,2.7,6,Cancelled
+BK11378,2026-04-06,City,Walk-in,Community hall,1.5,9,Confirmed
+BK10020,2026-04-06,Woden,Phone,Meeting room,4.3,16,Confirmed
+BK10179,2026-04-06,City,Phone,Community hall,3.4,14,Double-booked
+BK10555,2026-04-06,Gungahlin,Phone,Meeting room,1.8,8,Confirmed
+BK10628,2026-04-06,Woden,Phone,Computer lab,2.5,11,Cancelled
+BK10875,2026-04-06,Belconnen,Email,Study pod,3.4,11,Confirmed
+BK11151,2026-04-06,City,Phone,Study pod,2.7,15,Confirmed
+BK10405,2026-04-06,Woden,Web form,Study pod,2.4,5,Confirmed
+BK11090,2026-04-06,City,Phone,Study pod,2.4,9,Cancelled
+BK11736,2026-04-06,Gungahlin,Email,Study pod,2.2,4,Confirmed
+BK10666,2026-04-06,Gungahlin,Phone,Meeting room,2.6,10,Confirmed
+BK11766,2026-04-06,City,Web form,Meeting room,2.5,10,Confirmed
+BK11052,2026-04-06,Belconnen,Walk-in,Meeting room,1.8,5,Cancelled
+BK10158,2026-04-06,Gungahlin,Email,Study pod,3.1,12,Confirmed
+BK11007,2026-04-06,Woden,Phone,Study pod,2.8,5,Cancelled
+BK11050,2026-04-07,City,Web form,Meeting room,3.6,7,Confirmed
+BK11216,2026-04-07,Woden,Phone,Community hall,2.7,12,Confirmed
+BK11240,2026-04-07,City,Web form,Community hall,2.8,10,Confirmed
+BK11489,2026-04-07,Belconnen,Phone,Study pod,2.3,14,Double-booked
+BK10939,2026-04-07,Woden,Walk-in,Meeting room,1.9,13,Confirmed
+BK10114,2026-04-07,City,Phone,Meeting room,2.1,13,No-show
+BK10896,2026-04-07,Tuggeranong,Email,Meeting room,3.5,12,Confirmed
+BK10444,2026-04-07,Gungahlin,Web form,Study pod,3.9,4,Confirmed
+BK11617,2026-04-07,Gungahlin,Phone,Meeting room,3.0,5,Confirmed
+BK10419,2026-04-07,City,Walk-in,Study pod,0.9,9,Double-booked
+BK11206,2026-04-08,Gungahlin,Walk-in,Computer lab,0.4,9,Cancelled
+BK11295,2026-04-08,City,Walk-in,Study pod,1.1,8,Confirmed
+BK10802,2026-04-08,City,Phone,Community hall,4.1,11,Confirmed
+BK11459,2026-04-08,City,Phone,Meeting room,4.1,16,No-show
+BK10016,2026-04-08,Woden,Phone,Study pod,3.0,8,Confirmed
+BK11679,2026-04-08,City,Web form,Study pod,3.8,11,Cancelled
+BK10607,2026-04-08,City,Email,Meeting room,3.0,8,Cancelled
+BK11582,2026-04-08,Woden,Phone,Study pod,2.5,6,Confirmed
+BK11441,2026-04-08,Woden,Phone,Study pod,1.8,10,Confirmed
+BK10343,2026-04-08,Belconnen,Phone,Study pod,1.7,10,Confirmed
+BK10548,2026-04-08,Tuggeranong,Email,Meeting room,3.0,15,Confirmed
+BK10999,2026-04-08,Belconnen,Phone,Meeting room,3.4,10,Confirmed
+BK10295,2026-04-09,Belconnen,Phone,Meeting room,2.6,11,Confirmed
+BK10716,2026-04-09,Woden,Phone,Meeting room,3.0,3,Confirmed
+BK11164,2026-04-09,Tuggeranong,Email,Meeting room,3.5,8,Confirmed
+BK10448,2026-04-09,Tuggeranong,Phone,Study pod,2.5,12,Confirmed
+BK11719,2026-04-09,Woden,Web form,Study pod,3.6,9,No-show
+BK10700,2026-04-09,City,Web form,Meeting room,3.9,6,Confirmed
+BK11009,2026-04-09,Gungahlin,Web form,Study pod,3.0,6,No-show
+BK10365,2026-04-09,Belconnen,Walk-in,Meeting room,0.3,6,No-show
+BK11685,2026-04-09,Tuggeranong,Email,Community hall,4.4,11,Confirmed
+BK11014,2026-04-09,Tuggeranong,Phone,Meeting room,2.9,6,No-show
+BK11073,2026-04-10,Gungahlin,Phone,Community hall,3.1,17,Confirmed
+BK10996,2026-04-10,City,Email,Computer lab,3.0,14,Confirmed
+BK11194,2026-04-10,Tuggeranong,Web form,Community hall,2.9,8,Confirmed
+BK11664,2026-04-10,Gungahlin,Email,Computer lab,4.0,14,Confirmed
+BK11310,2026-04-10,City,Web form,Study pod,2.9,5,No-show
+BK11799,2026-04-10,Gungahlin,Walk-in,Computer lab,0.9,8,Cancelled
+BK10711,2026-04-10,City,Walk-in,Meeting room,1.2,7,Confirmed
+BK10678,2026-04-10,Belconnen,Web form,Study pod,0.9,3,Confirmed
+BK10577,2026-04-10,Woden,Web form,Meeting room,3.8,7,Confirmed
+BK10892,2026-04-10,Gungahlin,Phone,Computer lab,3.5,8,No-show
+BK10010,2026-04-10,Tuggeranong,Walk-in,Study pod,2.0,7,Confirmed
+BK11163,2026-04-11,Belconnen,Phone,Meeting room,2.6,12,Confirmed
+BK10487,2026-04-11,Tuggeranong,Phone,Meeting room,2.3,13,Confirmed
+BK10506,2026-04-11,City,Web form,Community hall,4.0,8,Confirmed
+BK11391,2026-04-11,Gungahlin,Walk-in,Study pod,0.4,5,Confirmed
+BK11146,2026-04-11,Gungahlin,Email,Study pod,3.6,5,Confirmed
+BK11298,2026-04-11,Belconnen,Phone,Study pod,3.6,11,Confirmed
+BK10655,2026-04-11,Belconnen,Walk-in,Meeting room,1.7,11,Confirmed
+BK10994,2026-04-11,Gungahlin,Phone,Community hall,3.3,16,Confirmed
+BK10746,2026-04-11,Woden,Phone,Study pod,1.9,13,Confirmed
+BK11500,2026-04-11,City,Email,Study pod,1.9,6,Confirmed
+BK11668,2026-04-11,City,Email,Meeting room,2.6,10,Confirmed
+BK10560,2026-04-12,City,Walk-in,Meeting room,2.4,7,Cancelled
+BK11552,2026-04-12,City,Email,Community hall,3.2,7,Confirmed
+BK10647,2026-04-12,Woden,Walk-in,Study pod,0.9,8,Confirmed
+BK11334,2026-04-12,City,Walk-in,Study pod,0.3,3,Confirmed
+BK11635,2026-04-12,City,Email,Meeting room,2.5,11,Confirmed
+BK10350,2026-04-12,Tuggeranong,Phone,Meeting room,4.4,10,Confirmed
+BK10605,2026-04-12,City,Email,Study pod,3.3,13,Confirmed
+BK10930,2026-04-12,City,Email,Meeting room,3.7,7,Confirmed
+BK11724,2026-04-12,Woden,Email,Study pod,2.9,18,Confirmed
+BK11340,2026-04-12,Belconnen,Phone,Meeting room,2.5,11,Confirmed
+BK10288,2026-04-13,City,Phone,Meeting room,3.5,12,Double-booked
+BK10304,2026-04-13,City,Phone,Community hall,2.9,15,Confirmed
+BK11379,2026-04-13,Belconnen,Email,Meeting room,3.9,3,Confirmed
+BK10916,2026-04-13,Belconnen,Walk-in,Meeting room,1.6,8,Confirmed
+BK11139,2026-04-13,City,Walk-in,Study pod,0.7,3,Confirmed
+BK10876,2026-04-13,Gungahlin,Walk-in,Meeting room,2.4,5,Confirmed
+BK11258,2026-04-13,City,Phone,Meeting room,2.1,14,Confirmed
+BK10926,2026-04-13,Tuggeranong,Email,Computer lab,1.6,6,Confirmed
+BK10538,2026-04-13,Belconnen,Web form,Computer lab,2.0,6,Confirmed
+BK10991,2026-04-14,Woden,Walk-in,Study pod,0.3,3,No-show
+BK10330,2026-04-14,Gungahlin,Phone,Study pod,2.4,12,Confirmed
+BK10806,2026-04-14,Belconnen,Phone,Computer lab,2.6,10,Confirmed
+BK10982,2026-04-14,Belconnen,Phone,Meeting room,2.7,7,Cancelled
+BK10878,2026-04-14,Gungahlin,Phone,Meeting room,2.8,13,Confirmed
+BK10294,2026-04-14,Woden,Walk-in,Meeting room,1.1,12,Confirmed
+BK11576,2026-04-14,Belconnen,Phone,Study pod,3.9,14,Confirmed
+BK10056,2026-04-14,Tuggeranong,Walk-in,Community hall,0.3,3,No-show
+BK10228,2026-04-14,Belconnen,Email,Study pod,3.9,9,Confirmed
+BK10028,2026-04-14,Belconnen,Email,Meeting room,3.4,7,Confirmed
+BK10788,2026-04-14,City,Email,Meeting room,3.0,13,Double-booked
+BK10761,2026-04-15,Gungahlin,Email,Study pod,3.9,5,Double-booked
+BK10131,2026-04-15,Belconnen,Walk-in,Study pod,1.7,6,Confirmed
+BK11364,2026-04-15,City,Email,Study pod,3.5,8,Confirmed
+BK11624,2026-04-15,City,Web form,Meeting room,3.7,6,Confirmed
+BK11496,2026-04-15,City,Phone,Study pod,3.6,13,Confirmed
+BK11221,2026-04-15,Tuggeranong,Phone,Meeting room,3.1,8,Confirmed
+BK10033,2026-04-15,Belconnen,Walk-in,Study pod,0.3,8,Confirmed
+BK10307,2026-04-15,City,Email,Study pod,3.5,11,No-show
+BK11322,2026-04-15,Belconnen,Phone,Community hall,2.9,10,Cancelled
+BK10329,2026-04-15,Belconnen,Phone,Computer lab,2.2,13,Confirmed
+BK11663,2026-04-15,Tuggeranong,Email,Study pod,2.6,11,Confirmed
+BK10654,2026-04-15,Belconnen,Phone,Meeting room,3.1,11,Confirmed
+BK11257,2026-04-16,Tuggeranong,Phone,Study pod,1.1,8,Double-booked
+BK10455,2026-04-16,Belconnen,Phone,Meeting room,3.2,12,Cancelled
+BK10133,2026-04-16,Gungahlin,Web form,Meeting room,3.4,11,No-show
+BK11564,2026-04-16,Gungahlin,Phone,Meeting room,2.0,10,Confirmed
+BK10112,2026-04-16,Gungahlin,Email,Study pod,3.8,6,Confirmed
+BK10754,2026-04-16,Tuggeranong,Web form,Community hall,3.3,11,Confirmed
+BK11002,2026-04-16,Woden,Walk-in,Meeting room,1.7,11,Confirmed
+BK10157,2026-04-16,Belconnen,Phone,Meeting room,1.2,13,Confirmed
+BK11083,2026-04-16,City,Phone,Community hall,1.7,15,Confirmed
+BK11128,2026-04-16,Tuggeranong,Email,Meeting room,3.2,7,Confirmed
+BK11386,2026-04-17,Woden,Web form,Meeting room,3.3,3,Confirmed
+BK11411,2026-04-17,Gungahlin,Phone,Meeting room,2.9,10,Confirmed
+BK11028,2026-04-17,Gungahlin,Phone,Computer lab,2.5,12,Confirmed
+BK11433,2026-04-17,Woden,Phone,Meeting room,3.1,12,Confirmed
+BK10078,2026-04-17,City,Email,Study pod,4.1,12,Confirmed
+BK10130,2026-04-17,City,Email,Meeting room,1.7,16,Confirmed
+BK10125,2026-04-17,Gungahlin,Phone,Study pod,2.5,17,Confirmed
+BK10705,2026-04-17,Gungahlin,Phone,Meeting room,2.3,7,Confirmed
+BK10979,2026-04-17,City,Email,Computer lab,2.8,8,Cancelled
+BK11188,2026-04-18,Tuggeranong,Walk-in,Community hall,0.4,8,Confirmed
+BK11758,2026-04-18,City,Phone,Study pod,1.5,10,Confirmed
+BK10115,2026-04-18,Woden,Phone,Meeting room,2.6,12,Confirmed
+BK10569,2026-04-18,City,Phone,Study pod,1.1,11,Confirmed
+BK11543,2026-04-18,Woden,Email,Computer lab,2.5,4,Confirmed
+BK11727,2026-04-18,City,Phone,Meeting room,2.3,12,Confirmed
+BK11671,2026-04-18,City,Email,Study pod,3.4,7,Confirmed
+BK10436,2026-04-18,Gungahlin,Phone,Meeting room,2.3,12,Confirmed
+BK10977,2026-04-19,Woden,Phone,Study pod,2.3,11,Confirmed
+BK11454,2026-04-19,Woden,Email,Study pod,3.4,11,Confirmed
+BK10128,2026-04-19,Gungahlin,Walk-in,Meeting room,2.5,12,No-show
+BK11764,2026-04-19,City,Email,Study pod,2.0,8,Confirmed
+BK10707,2026-04-19,City,Phone,Computer lab,1.8,8,No-show
+BK11630,2026-04-19,City,Email,Meeting room,3.7,13,Confirmed
+BK10921,2026-04-19,City,Email,Study pod,3.6,13,Confirmed
+BK11343,2026-04-19,Tuggeranong,Phone,Study pod,1.6,6,No-show
+BK10287,2026-04-19,Woden,Web form,Community hall,3.6,6,Confirmed
+BK10534,2026-04-20,City,Phone,Study pod,2.3,14,No-show
+BK11759,2026-04-20,Gungahlin,Phone,Meeting room,1.7,9,Confirmed
+BK10423,2026-04-20,Belconnen,Walk-in,Community hall,2.4,8,Confirmed
+BK10596,2026-04-20,Gungahlin,Walk-in,Study pod,1.5,6,Double-booked
+BK10929,2026-04-20,City,Email,Study pod,2.7,8,Cancelled
+BK10265,2026-04-20,Woden,Walk-in,Meeting room,0.3,4,Double-booked
+BK11626,2026-04-20,City,Web form,Meeting room,2.0,9,Confirmed
+BK10227,2026-04-20,Woden,Email,Meeting room,2.0,7,Confirmed
+BK10676,2026-04-20,City,Walk-in,Meeting room,2.1,10,Confirmed
+BK11790,2026-04-21,Woden,Web form,Community hall,3.5,10,Confirmed
+BK11627,2026-04-21,Gungahlin,Web form,Meeting room,4.9,9,Confirmed
+BK11117,2026-04-21,City,Phone,Community hall,2.2,14,Confirmed
+BK10259,2026-04-21,Tuggeranong,Walk-in,Computer lab,0.3,5,Confirmed
+BK11155,2026-04-21,City,Email,Meeting room,3.4,7,Cancelled
+BK11414,2026-04-21,Gungahlin,Phone,Meeting room,2.3,9,No-show
+BK10241,2026-04-21,City,Walk-in,Meeting room,1.1,10,Confirmed
+BK11160,2026-04-21,Belconnen,Web form,Study pod,2.7,7,Confirmed
+BK10984,2026-04-21,City,Phone,Computer lab,2.3,10,Confirmed
+BK10914,2026-04-22,Woden,Walk-in,Community hall,1.0,5,Confirmed
+BK11317,2026-04-22,Belconnen,Web form,Meeting room,2.6,3,No-show
+BK10980,2026-04-22,Gungahlin,Email,Meeting room,3.0,7,Confirmed
+BK10785,2026-04-22,Gungahlin,Phone,Meeting room,3.8,10,Confirmed
+BK10965,2026-04-22,Belconnen,Walk-in,Community hall,0.3,11,Cancelled
+BK11545,2026-04-22,City,Email,Meeting room,4.1,4,Double-booked
+BK10547,2026-04-22,Gungahlin,Email,Community hall,3.2,12,Confirmed
+BK10269,2026-04-22,City,Phone,Community hall,4.1,14,Cancelled
+BK11395,2026-04-22,Belconnen,Phone,Community hall,1.5,10,Confirmed
+BK10697,2026-04-22,City,Phone,Meeting room,2.4,11,Double-booked
+BK11422,2026-04-22,Tuggeranong,Phone,Community hall,3.1,10,Confirmed
+BK11349,2026-04-23,Gungahlin,Phone,Community hall,2.2,8,Cancelled
+BK10664,2026-04-23,Belconnen,Walk-in,Study pod,0.3,7,Confirmed
+BK11187,2026-04-23,Gungahlin,Phone,Meeting room,4.0,10,No-show
+BK10519,2026-04-23,Belconnen,Web form,Study pod,2.8,7,Double-booked
+BK11643,2026-04-23,City,Phone,Study pod,2.5,12,Confirmed
+BK10454,2026-04-23,City,Walk-in,Meeting room,1.4,10,Confirmed
+BK11607,2026-04-23,Belconnen,Web form,Meeting room,3.3,5,Confirmed
+BK10687,2026-04-23,Tuggeranong,Email,Study pod,3.7,10,Confirmed
+BK10530,2026-04-23,Belconnen,Web form,Meeting room,4.3,7,Confirmed
+BK10467,2026-04-23,City,Phone,Meeting room,2.7,14,Confirmed
+BK11504,2026-04-23,Gungahlin,Walk-in,Meeting room,1.1,12,Confirmed
+BK11653,2026-04-23,City,Web form,Meeting room,2.8,10,Confirmed
+BK11579,2026-04-24,Gungahlin,Web form,Community hall,3.4,8,Confirmed
+BK11567,2026-04-24,Gungahlin,Email,Meeting room,4.4,11,Confirmed
+BK10719,2026-04-24,Tuggeranong,Phone,Meeting room,1.4,10,No-show
+BK10136,2026-04-24,Woden,Phone,Meeting room,1.6,11,Cancelled
+BK10493,2026-04-24,Gungahlin,Phone,Meeting room,2.1,15,No-show
+BK10624,2026-04-24,Woden,Walk-in,Study pod,1.0,5,Confirmed
+BK10966,2026-04-24,City,Web form,Community hall,2.8,7,Cancelled
+BK11763,2026-04-24,Tuggeranong,Phone,Community hall,2.5,7,Confirmed
+BK11524,2026-04-24,City,Web form,Community hall,2.4,10,No-show
+BK11047,2026-04-24,Tuggeranong,Web form,Study pod,2.4,3,No-show
+BK10393,2026-04-24,Tuggeranong,Phone,Meeting room,3.1,7,Confirmed
+BK11180,2026-04-25,Gungahlin,Phone,Community hall,3.5,14,Confirmed
+BK10489,2026-04-25,City,Phone,Meeting room,3.2,14,Confirmed
+BK11757,2026-04-25,Woden,Email,Meeting room,3.9,10,Double-booked
+BK10849,2026-04-25,Tuggeranong,Email,Meeting room,3.5,10,Confirmed
+BK10192,2026-04-25,Woden,Phone,Community hall,1.9,14,No-show
+BK10895,2026-04-26,Tuggeranong,Phone,Study pod,2.3,15,Confirmed
+BK10952,2026-04-26,Belconnen,Email,Community hall,2.3,4,Confirmed
+BK11304,2026-04-26,Woden,Phone,Study pod,1.4,13,No-show
+BK10955,2026-04-26,City,Web form,Study pod,2.8,12,Confirmed
+BK10766,2026-04-26,Woden,Walk-in,Meeting room,0.5,12,Confirmed
+BK11134,2026-04-26,City,Phone,Meeting room,2.6,17,Confirmed
+BK10268,2026-04-26,Woden,Walk-in,Meeting room,1.1,5,Confirmed
+BK10671,2026-04-26,City,Email,Study pod,3.3,12,Confirmed
+BK11661,2026-04-26,Woden,Email,Study pod,3.8,5,Confirmed
+BK10322,2026-04-26,Belconnen,Web form,Study pod,3.1,8,Confirmed
+BK10986,2026-04-27,Belconnen,Phone,Computer lab,4.6,14,Confirmed
+BK10600,2026-04-27,Tuggeranong,Email,Study pod,3.1,14,Double-booked
+BK11539,2026-04-27,Woden,Walk-in,Study pod,1.4,9,Confirmed
+BK11553,2026-04-27,Woden,Walk-in,Meeting room,0.3,4,Confirmed
+BK10701,2026-04-27,Gungahlin,Phone,Meeting room,3.6,11,No-show
+BK11199,2026-04-27,City,Phone,Meeting room,3.0,11,Confirmed
+BK10899,2026-04-27,Belconnen,Email,Meeting room,3.6,10,Double-booked
+BK11396,2026-04-27,Woden,Walk-in,Meeting room,2.5,8,No-show
+BK11660,2026-04-27,City,Email,Study pod,3.7,8,Confirmed
+BK10824,2026-04-28,Woden,Email,Meeting room,3.2,5,Confirmed
+BK11289,2026-04-28,Tuggeranong,Web form,Study pod,2.3,7,Confirmed
+BK10674,2026-04-28,Woden,Phone,Meeting room,3.4,13,Confirmed
+BK11637,2026-04-28,City,Phone,Meeting room,2.4,14,Confirmed
+BK11210,2026-04-28,Woden,Email,Community hall,3.9,13,Confirmed
+BK10995,2026-04-28,Belconnen,Phone,Meeting room,2.4,8,Confirmed
+BK10342,2026-04-28,Gungahlin,Phone,Meeting room,2.3,16,Confirmed
+BK11752,2026-04-29,Woden,Walk-in,Study pod,1.9,12,Cancelled
+BK11170,2026-04-29,Belconnen,Walk-in,Study pod,1.0,6,Confirmed
+BK11171,2026-04-29,City,Email,Community hall,1.4,10,Confirmed
+BK10879,2026-04-29,City,Email,Community hall,3.2,4,Confirmed
+BK10191,2026-04-29,Tuggeranong,Email,Meeting room,3.2,11,Confirmed
+BK10039,2026-04-29,Woden,Phone,Meeting room,4.0,11,Confirmed
+BK10598,2026-04-29,Belconnen,Phone,Community hall,3.1,18,Confirmed
+BK10244,2026-04-29,City,Phone,Meeting room,2.6,9,Confirmed
+BK10084,2026-04-29,City,Phone,Study pod,4.0,12,Confirmed
+BK10239,2026-04-29,City,Email,Study pod,3.0,11,Confirmed
+BK11754,2026-04-29,Woden,Email,Computer lab,3.0,9,No-show
+BK10098,2026-04-30,Woden,Web form,Meeting room,2.5,4,Confirmed
+BK10129,2026-04-30,Gungahlin,Phone,Meeting room,3.4,13,Confirmed
+BK11369,2026-04-30,City,Walk-in,Meeting room,1.5,10,Cancelled
+BK10457,2026-04-30,City,Email,Meeting room,3.3,9,No-show
+BK10340,2026-04-30,Belconnen,Walk-in,Community hall,0.6,9,Double-booked
+BK11466,2026-04-30,City,Phone,Community hall,2.1,8,Double-booked
+BK10474,2026-04-30,Woden,Web form,Study pod,3.2,11,Confirmed
+BK10657,2026-04-30,Belconnen,Email,Study pod,4.3,14,No-show
+BK11195,2026-04-30,Woden,Phone,Meeting room,3.0,14,Confirmed
+BK11416,2026-04-30,Woden,Phone,Community hall,1.4,6,No-show
+BK11234,2026-04-30,Belconnen,Email,Meeting room,3.1,14,Confirmed
+BK10672,2026-04-30,Tuggeranong,Email,Community hall,2.6,13,No-show
+BK11584,2026-04-30,Tuggeranong,Walk-in,Meeting room,0.4,3,Confirmed
+BK10742,2026-04-30,City,Email,Meeting room,3.1,8,Confirmed
+BK10781,2026-04-30,Gungahlin,Walk-in,Meeting room,0.3,10,Confirmed
+BK10919,2026-04-30,Tuggeranong,Email,Meeting room,3.3,7,Confirmed
+BK10957,2026-04-30,Belconnen,Phone,Study pod,2.9,14,Confirmed
+BK11110,2026-04-30,Woden,Phone,Meeting room,1.8,13,Confirmed
+BK10568,2026-05-01,Tuggeranong,Walk-in,Meeting room,1.4,8,Confirmed
+BK11127,2026-05-01,Belconnen,Phone,Community hall,4.3,8,Confirmed
+BK10599,2026-05-01,City,Email,Community hall,3.4,9,Confirmed
+BK11336,2026-05-01,Belconnen,Phone,Community hall,2.9,11,Confirmed
+BK11067,2026-05-01,Belconnen,Walk-in,Meeting room,0.3,7,Confirmed
+BK10615,2026-05-01,City,Phone,Computer lab,2.3,7,Confirmed
+BK11716,2026-05-02,Woden,Phone,Study pod,2.6,12,Confirmed
+BK10983,2026-05-02,Belconnen,Walk-in,Meeting room,1.0,5,Confirmed
+BK11714,2026-05-02,City,Phone,Meeting room,2.3,9,Confirmed
+BK10025,2026-05-02,Gungahlin,Phone,Study pod,4.0,16,Confirmed
+BK10651,2026-05-03,City,Email,Meeting room,3.0,10,Confirmed
+BK11437,2026-05-03,Tuggeranong,Phone,Meeting room,3.2,12,Confirmed
+BK11129,2026-05-03,Woden,Email,Meeting room,2.8,8,Confirmed
+BK10501,2026-05-03,Tuggeranong,Phone,Study pod,3.3,14,Confirmed
+BK11254,2026-05-03,City,Email,Meeting room,2.7,14,Double-booked
+BK11722,2026-05-03,Woden,Phone,Study pod,2.4,6,Confirmed
+BK10933,2026-05-03,Belconnen,Phone,Study pod,2.5,8,Confirmed
+BK10823,2026-05-03,Belconnen,Email,Meeting room,2.5,8,Confirmed
+BK11204,2026-05-03,Belconnen,Email,Study pod,3.4,10,Confirmed
+BK11088,2026-05-03,Belconnen,Web form,Study pod,2.9,11,Confirmed
+BK10243,2026-05-03,City,Walk-in,Meeting room,1.5,10,Confirmed
+BK11220,2026-05-03,City,Phone,Community hall,3.1,14,Confirmed
+BK10985,2026-05-03,City,Phone,Computer lab,2.3,16,Confirmed
+BK10770,2026-05-03,Belconnen,Phone,Computer lab,1.6,11,Confirmed
+BK11397,2026-05-03,Woden,Phone,Community hall,2.8,9,Confirmed
+BK11223,2026-05-04,Tuggeranong,Phone,Computer lab,1.5,12,Confirmed
+BK10841,2026-05-04,Woden,Phone,Meeting room,2.2,6,Confirmed
+BK11692,2026-05-04,Woden,Email,Meeting room,1.5,8,Confirmed
+BK11596,2026-05-04,Belconnen,Email,Meeting room,3.2,12,Confirmed
+BK10002,2026-05-04,Belconnen,Phone,Study pod,2.0,16,Cancelled
+BK10122,2026-05-04,City,Web form,Study pod,1.3,9,Cancelled
+BK11276,2026-05-04,City,Phone,Community hall,1.4,9,Confirmed
+BK10729,2026-05-04,Gungahlin,Phone,Meeting room,2.6,7,Confirmed
+BK10236,2026-05-05,Belconnen,Email,Study pod,5.1,5,Confirmed
+BK10371,2026-05-05,Tuggeranong,Phone,Meeting room,3.5,13,Confirmed
+BK10254,2026-05-05,Woden,Email,Computer lab,2.3,7,Double-booked
+BK10478,2026-05-05,City,Email,Community hall,3.2,9,Confirmed
+BK10315,2026-05-05,Gungahlin,Email,Meeting room,3.5,9,Confirmed
+BK10161,2026-05-05,Woden,Email,Computer lab,3.9,9,No-show
+BK10445,2026-05-05,Woden,Email,Community hall,2.9,10,Confirmed
+BK10155,2026-05-05,Tuggeranong,Email,Community hall,4.2,9,Confirmed
+BK11647,2026-05-05,Tuggeranong,Phone,Meeting room,2.1,16,Cancelled
+BK11048,2026-05-06,Belconnen,Phone,Study pod,2.4,6,Confirmed
+BK11612,2026-05-06,City,Phone,Meeting room,1.8,10,No-show
+BK10121,2026-05-06,Woden,Walk-in,Computer lab,1.5,13,Double-booked
+BK10821,2026-05-06,Tuggeranong,Phone,Study pod,2.8,10,Confirmed
+BK10107,2026-05-06,Gungahlin,Phone,Meeting room,1.7,9,No-show
+BK10858,2026-05-06,Woden,Web form,Meeting room,1.6,6,Confirmed
+BK10818,2026-05-06,Woden,Email,Study pod,2.4,9,Cancelled
+BK10079,2026-05-06,City,Phone,Meeting room,2.1,12,Cancelled
+BK10310,2026-05-06,City,Walk-in,Study pod,1.9,9,Confirmed
+BK11131,2026-05-06,Woden,Email,Meeting room,2.6,7,Confirmed
+BK10282,2026-05-07,City,Phone,Computer lab,2.8,11,Confirmed
+BK11426,2026-05-07,Woden,Phone,Community hall,2.4,12,Confirmed
+BK11423,2026-05-07,Belconnen,Phone,Meeting room,2.2,10,Confirmed
+BK10640,2026-05-07,Belconnen,Walk-in,Study pod,0.7,3,Confirmed
+BK10735,2026-05-07,Woden,Phone,Study pod,2.4,18,Confirmed
+BK11070,2026-05-07,Tuggeranong,Phone,Meeting room,1.9,9,Confirmed
+BK10311,2026-05-07,Tuggeranong,Walk-in,Study pod,2.2,3,Double-booked
+BK11328,2026-05-07,Belconnen,Phone,Study pod,2.7,8,Confirmed
+BK11305,2026-05-07,City,Email,Community hall,3.1,6,Confirmed
+BK11273,2026-05-07,City,Phone,Study pod,3.0,12,Confirmed
+BK10710,2026-05-08,Woden,Phone,Study pod,3.0,13,No-show
+BK10549,2026-05-08,Belconnen,Phone,Computer lab,2.3,15,Confirmed
+BK10048,2026-05-08,Belconnen,Walk-in,Community hall,1.6,4,No-show
+BK11297,2026-05-08,Belconnen,Email,Computer lab,3.6,8,Confirmed
+BK11326,2026-05-08,Woden,Walk-in,Study pod,1.7,11,Confirmed
+BK11667,2026-05-08,Woden,Phone,Study pod,3.1,13,Confirmed
+BK10256,2026-05-08,City,Phone,Study pod,3.3,10,No-show
+BK10415,2026-05-08,Woden,Email,Community hall,4.4,10,Confirmed
+BK10826,2026-05-08,City,Phone,Study pod,1.1,6,Confirmed
+BK10074,2026-05-09,Gungahlin,Phone,Community hall,3.2,10,No-show
+BK11695,2026-05-09,Belconnen,Web form,Study pod,3.6,9,Confirmed
+BK11702,2026-05-09,City,Email,Study pod,4.4,14,No-show
+BK10635,2026-05-09,Belconnen,Email,Study pod,3.1,9,Confirmed
+BK10787,2026-05-09,Gungahlin,Email,Study pod,2.8,11,Confirmed
+BK10812,2026-05-09,Tuggeranong,Web form,Meeting room,4.3,7,Confirmed
+BK10097,2026-05-09,Belconnen,Phone,Meeting room,1.9,3,Confirmed
+BK10614,2026-05-09,City,Web form,Meeting room,4.0,8,Double-booked
+BK11779,2026-05-09,Tuggeranong,Phone,Meeting room,1.0,7,Confirmed
+BK10190,2026-05-09,City,Phone,Study pod,2.6,16,Confirmed
+BK11509,2026-05-09,City,Web form,Community hall,2.9,6,Confirmed
+BK10059,2026-05-09,Woden,Email,Community hall,4.2,8,Confirmed
+BK11061,2026-05-10,Belconnen,Phone,Meeting room,2.4,16,Confirmed
+BK11546,2026-05-10,Tuggeranong,Phone,Meeting room,3.4,13,Confirmed
+BK10940,2026-05-10,City,Phone,Meeting room,2.6,9,Confirmed
+BK10586,2026-05-10,Woden,Web form,Community hall,3.4,5,Confirmed
+BK11148,2026-05-10,City,Phone,Study pod,2.4,14,Confirmed
+BK11182,2026-05-10,Gungahlin,Email,Meeting room,5.4,7,Confirmed
+BK10007,2026-05-11,City,Phone,Meeting room,1.3,11,No-show
+BK11613,2026-05-11,Gungahlin,Phone,Computer lab,2.1,15,Confirmed
+BK10183,2026-05-11,Belconnen,Walk-in,Community hall,1.0,4,Confirmed
+BK10421,2026-05-11,Belconnen,Email,Meeting room,2.8,10,Confirmed
+BK10665,2026-05-11,Belconnen,Email,Community hall,3.6,9,Confirmed
+BK10174,2026-05-11,City,Walk-in,Study pod,0.8,6,Confirmed
+BK10874,2026-05-11,Belconnen,Email,Study pod,4.0,9,No-show
+BK10865,2026-05-12,Gungahlin,Phone,Computer lab,2.7,16,No-show
+BK11347,2026-05-12,City,Email,Meeting room,3.2,9,Confirmed
+BK10085,2026-05-12,Gungahlin,Web form,Community hall,2.8,10,Cancelled
+BK10042,2026-05-12,City,Phone,Computer lab,3.3,9,Confirmed
+BK11471,2026-05-12,Gungahlin,Phone,Meeting room,3.2,9,Cancelled
+BK10981,2026-05-12,City,Email,Meeting room,3.4,12,Confirmed
+BK11302,2026-05-12,Tuggeranong,Web form,Community hall,2.0,5,Confirmed
+BK11594,2026-05-12,Gungahlin,Web form,Computer lab,3.3,5,Double-booked
+BK10203,2026-05-12,Tuggeranong,Walk-in,Meeting room,2.9,6,Confirmed
+BK11732,2026-05-12,Gungahlin,Web form,Community hall,3.6,7,Confirmed
+BK10931,2026-05-12,Tuggeranong,Web form,Study pod,3.9,6,Confirmed
+BK11193,2026-05-12,Woden,Phone,Community hall,2.4,6,Cancelled
+BK10222,2026-05-13,City,Walk-in,Meeting room,2.9,6,Confirmed
+BK11063,2026-05-13,City,Phone,Meeting room,2.7,10,Confirmed
+BK10109,2026-05-13,City,Email,Computer lab,2.5,14,Confirmed
+BK11599,2026-05-13,Gungahlin,Email,Meeting room,2.4,7,Confirmed
+BK11040,2026-05-13,City,Phone,Computer lab,2.1,8,Confirmed
+BK11538,2026-05-13,Woden,Email,Meeting room,3.8,6,Confirmed
+BK11521,2026-05-14,City,Phone,Computer lab,2.8,13,Confirmed
+BK11316,2026-05-14,City,Phone,Meeting room,3.0,6,Confirmed
+BK10905,2026-05-14,City,Email,Community hall,4.1,15,Confirmed
+BK10891,2026-05-14,Belconnen,Phone,Meeting room,2.7,5,Confirmed
+BK10540,2026-05-14,Tuggeranong,Phone,Meeting room,4.1,6,No-show
+BK11196,2026-05-14,Belconnen,Phone,Meeting room,1.1,13,Confirmed
+BK11044,2026-05-14,City,Walk-in,Study pod,0.4,12,Confirmed
+BK11076,2026-05-14,Gungahlin,Email,Computer lab,3.5,6,Confirmed
+BK11275,2026-05-14,City,Email,Meeting room,3.6,8,Confirmed
+BK10014,2026-05-15,Tuggeranong,Web form,Meeting room,2.5,4,Confirmed
+BK10235,2026-05-15,Belconnen,Phone,Community hall,3.0,11,Confirmed
+BK11674,2026-05-15,Woden,Email,Study pod,4.7,10,Confirmed
+BK11331,2026-05-15,Belconnen,Email,Meeting room,4.2,5,Confirmed
+BK11749,2026-05-15,City,Walk-in,Meeting room,1.0,8,Confirmed
+BK10773,2026-05-15,Belconnen,Phone,Community hall,2.4,12,Confirmed
+BK10429,2026-05-15,Tuggeranong,Phone,Meeting room,1.3,11,Confirmed
+BK10176,2026-05-15,City,Email,Meeting room,5.5,4,Confirmed
+BK10211,2026-05-15,City,Email,Meeting room,4.3,7,Confirmed
+BK10680,2026-05-16,City,Web form,Study pod,1.8,11,Confirmed
+BK11118,2026-05-16,Gungahlin,Email,Study pod,3.9,14,Confirmed
+BK10460,2026-05-16,Tuggeranong,Email,Meeting room,2.9,9,Confirmed
+BK11597,2026-05-16,Woden,Phone,Study pod,3.3,14,Confirmed
+BK10173,2026-05-16,City,Web form,Meeting room,3.0,5,Confirmed
+BK10726,2026-05-16,City,Phone,Meeting room,3.2,10,Cancelled
+BK10394,2026-05-16,Belconnen,Phone,Study pod,3.4,9,Confirmed
+BK11136,2026-05-16,Gungahlin,Web form,Meeting room,3.3,8,Confirmed
+BK10224,2026-05-16,City,Email,Meeting room,3.5,9,Confirmed
+BK11207,2026-05-16,Tuggeranong,Web form,Community hall,3.0,7,Confirmed
+BK10792,2026-05-16,Tuggeranong,Phone,Community hall,1.0,11,Confirmed
+BK10696,2026-05-16,City,Phone,Study pod,3.1,10,Confirmed
+BK11640,2026-05-16,City,Email,Meeting room,3.1,11,Double-booked
+BK11784,2026-05-17,Tuggeranong,Phone,Community hall,2.0,11,Cancelled
+BK10317,2026-05-17,City,Email,Study pod,3.9,13,Confirmed
+BK10316,2026-05-17,Tuggeranong,Phone,Meeting room,1.6,12,Confirmed
+BK11669,2026-05-17,Belconnen,Web form,Study pod,3.3,3,No-show
+BK10675,2026-05-17,Belconnen,Phone,Meeting room,2.8,8,Confirmed
+BK10712,2026-05-17,Woden,Walk-in,Computer lab,0.3,9,Confirmed
+BK10730,2026-05-17,Woden,Email,Community hall,3.5,10,No-show
+BK10759,2026-05-17,Gungahlin,Phone,Meeting room,2.6,10,Confirmed
+BK10736,2026-05-17,Belconnen,Phone,Meeting room,2.7,12,Confirmed
+BK11713,2026-05-18,City,Walk-in,Study pod,0.4,7,Confirmed
+BK10556,2026-05-18,City,Phone,Study pod,2.6,11,Confirmed
+BK10661,2026-05-18,Belconnen,Email,Computer lab,3.7,16,No-show
+BK11590,2026-05-18,City,Web form,Meeting room,3.3,8,No-show
+BK11348,2026-05-18,Belconnen,Phone,Meeting room,2.8,14,No-show
+BK11008,2026-05-18,Belconnen,Walk-in,Community hall,1.4,11,Confirmed
+BK11572,2026-05-18,Gungahlin,Walk-in,Meeting room,1.3,7,Confirmed
+BK11231,2026-05-18,Woden,Walk-in,Computer lab,1.1,3,Double-booked
+BK11217,2026-05-18,Woden,Phone,Computer lab,2.2,8,Confirmed
+BK11032,2026-05-18,Woden,Walk-in,Study pod,1.5,9,Confirmed
+BK11723,2026-05-18,City,Web form,Meeting room,2.9,7,Confirmed
+BK10885,2026-05-18,Gungahlin,Walk-in,Community hall,0.8,5,Confirmed
+BK10012,2026-05-18,City,Web form,Community hall,2.4,3,Confirmed
+BK10756,2026-05-19,Tuggeranong,Phone,Study pod,3.2,10,Confirmed
+BK11448,2026-05-19,Belconnen,Phone,Meeting room,1.7,8,Confirmed
+BK11001,2026-05-19,City,Phone,Study pod,2.2,15,Confirmed
+BK10214,2026-05-19,Belconnen,Web form,Study pod,2.9,9,Confirmed
+BK10431,2026-05-19,Tuggeranong,Email,Study pod,1.8,3,Confirmed
+BK10470,2026-05-19,Tuggeranong,Phone,Study pod,2.1,12,Confirmed
+BK10738,2026-05-19,City,Phone,Study pod,1.8,9,Confirmed
+BK10804,2026-05-19,Gungahlin,Email,Meeting room,4.0,7,Cancelled
+BK11280,2026-05-19,City,Walk-in,Computer lab,2.0,7,Confirmed
+BK11281,2026-05-19,Belconnen,Web form,Computer lab,2.3,8,No-show
+BK10602,2026-05-19,City,Phone,Meeting room,2.5,12,Confirmed
+BK11721,2026-05-19,City,Web form,Meeting room,3.8,4,Double-booked
+BK11601,2026-05-19,Gungahlin,Email,Meeting room,2.8,11,Double-booked
+BK10376,2026-05-19,Belconnen,Phone,Meeting room,3.5,13,Confirmed
+BK10630,2026-05-19,Tuggeranong,Phone,Meeting room,3.8,16,Confirmed
+BK11512,2026-05-20,Belconnen,Phone,Meeting room,3.3,12,Confirmed
+BK11035,2026-05-20,Tuggeranong,Phone,Community hall,2.8,12,Confirmed
+BK10058,2026-05-20,Woden,Email,Meeting room,2.8,7,Confirmed
+BK10511,2026-05-20,Gungahlin,Web form,Study pod,4.5,5,Confirmed
+BK11393,2026-05-20,City,Phone,Community hall,2.3,10,Cancelled
+BK10377,2026-05-20,Woden,Phone,Study pod,3.3,10,Confirmed
+BK11138,2026-05-20,Gungahlin,Email,Meeting room,4.6,7,Confirmed
+BK11741,2026-05-20,Belconnen,Walk-in,Meeting room,1.2,10,Confirmed
+BK10061,2026-05-20,Tuggeranong,Email,Meeting room,2.9,10,Confirmed
+BK10877,2026-05-20,City,Email,Community hall,4.4,10,Confirmed
+BK10390,2026-05-20,Tuggeranong,Email,Meeting room,3.1,14,Confirmed
+BK11666,2026-05-21,Belconnen,Phone,Study pod,0.4,17,Confirmed
+BK10894,2026-05-21,City,Web form,Study pod,4.5,9,Cancelled
+BK11377,2026-05-21,Woden,Phone,Meeting room,2.2,13,Cancelled
+BK10359,2026-05-21,City,Web form,Meeting room,2.4,5,Confirmed
+BK10462,2026-05-21,City,Email,Study pod,2.5,11,Cancelled
+BK11233,2026-05-21,City,Web form,Computer lab,3.0,10,Confirmed
+BK11097,2026-05-22,Gungahlin,Phone,Study pod,1.6,14,Confirmed
+BK10246,2026-05-22,Belconnen,Walk-in,Study pod,1.0,6,Confirmed
+BK10041,2026-05-22,Gungahlin,Walk-in,Meeting room,1.1,8,Confirmed
+BK11072,2026-05-22,Gungahlin,Walk-in,Study pod,1.1,9,No-show
+BK11064,2026-05-22,City,Walk-in,Computer lab,0.9,10,Confirmed
+BK11789,2026-05-22,Woden,Email,Computer lab,3.9,8,Confirmed
+BK10492,2026-05-22,Woden,Phone,Community hall,2.4,15,Double-booked
+BK11133,2026-05-23,Belconnen,Email,Meeting room,4.4,8,Confirmed
+BK11300,2026-05-23,Gungahlin,Phone,Study pod,2.6,21,Confirmed
+BK10050,2026-05-23,City,Email,Meeting room,3.5,10,Confirmed
+BK10233,2026-05-23,Tuggeranong,Walk-in,Meeting room,1.8,9,Confirmed
+BK11203,2026-05-23,Woden,Web form,Community hall,1.2,4,No-show
+BK10741,2026-05-23,City,Phone,Meeting room,1.8,8,Confirmed
+BK10013,2026-05-23,City,Web form,Meeting room,3.0,13,Confirmed
+BK11673,2026-05-23,City,Walk-in,Study pod,1.3,8,Confirmed
+BK11274,2026-05-23,City,Phone,Meeting room,2.8,8,Confirmed
+BK11670,2026-05-23,City,Phone,Computer lab,3.7,12,Confirmed
+BK10656,2026-05-24,Woden,Web form,Meeting room,2.5,4,Cancelled
+BK11774,2026-05-24,Belconnen,Email,Meeting room,2.1,11,Confirmed
+BK11147,2026-05-24,Gungahlin,Email,Meeting room,3.2,8,Confirmed
+BK10206,2026-05-24,Tuggeranong,Phone,Meeting room,2.4,8,Confirmed
+BK10488,2026-05-24,City,Web form,Computer lab,3.1,4,Confirmed
+BK10319,2026-05-24,City,Phone,Study pod,4.7,10,Cancelled
+BK10127,2026-05-24,City,Phone,Meeting room,3.2,11,Cancelled
+BK10713,2026-05-24,City,Phone,Computer lab,3.8,12,Confirmed
+BK10422,2026-05-24,Belconnen,Phone,Meeting room,3.6,10,Confirmed
+BK10088,2026-05-24,Tuggeranong,Phone,Study pod,1.5,7,Confirmed
+BK11690,2026-05-25,City,Walk-in,Community hall,1.0,10,Confirmed
+BK10644,2026-05-25,Woden,Email,Meeting room,2.8,8,Confirmed
+BK10001,2026-05-25,Woden,Phone,Study pod,2.1,7,Confirmed
+BK11057,2026-05-25,City,Phone,Meeting room,3.6,12,Confirmed
+BK11557,2026-05-25,Belconnen,Phone,Study pod,4.0,10,Confirmed
+BK10863,2026-05-25,City,Phone,Computer lab,2.3,12,Double-booked
+BK11060,2026-05-25,Tuggeranong,Email,Computer lab,3.4,4,Cancelled
+BK10910,2026-05-25,Woden,Phone,Meeting room,2.6,7,Confirmed
+BK10733,2026-05-25,City,Email,Study pod,4.0,13,Confirmed
+BK10369,2026-05-25,Belconnen,Email,Study pod,3.7,15,No-show
+BK10172,2026-05-25,City,Email,Meeting room,3.2,12,Confirmed
+BK11277,2026-05-25,City,Walk-in,Study pod,1.6,4,Confirmed
+BK10835,2026-05-26,Gungahlin,Walk-in,Community hall,0.3,7,Confirmed
+BK10401,2026-05-26,City,Email,Meeting room,3.4,10,Confirmed
+BK11468,2026-05-26,Woden,Phone,Study pod,3.3,10,Confirmed
+BK11610,2026-05-26,Woden,Email,Meeting room,1.9,3,Confirmed
+BK10209,2026-05-26,Woden,Phone,Meeting room,3.5,11,Confirmed
+BK11440,2026-05-26,Belconnen,Phone,Study pod,4.2,11,Confirmed
+BK11241,2026-05-26,City,Email,Study pod,2.4,7,Confirmed
+BK10601,2026-05-26,Belconnen,Web form,Meeting room,3.5,8,Confirmed
+BK10597,2026-05-26,Belconnen,Email,Study pod,3.2,8,Confirmed
+BK10814,2026-05-26,Tuggeranong,Phone,Meeting room,3.0,9,Confirmed
+BK11312,2026-05-26,Tuggeranong,Walk-in,Study pod,1.1,8,Confirmed
+BK11338,2026-05-26,Belconnen,Phone,Study pod,3.4,8,Confirmed
+BK10049,2026-05-26,City,Phone,Meeting room,2.0,12,Confirmed
+BK11730,2026-05-26,Belconnen,Phone,Computer lab,3.2,15,Confirmed
+BK10159,2026-05-27,Belconnen,Walk-in,Meeting room,2.2,3,Confirmed
+BK10689,2026-05-27,City,Phone,Study pod,3.7,12,Confirmed
+BK10917,2026-05-27,City,Email,Computer lab,4.1,13,Double-booked
+BK10805,2026-05-27,Woden,Web form,Study pod,2.7,10,No-show
+BK10024,2026-05-27,City,Phone,Community hall,1.6,13,Confirmed
+BK11415,2026-05-27,City,Phone,Study pod,2.2,5,Confirmed
+BK10612,2026-05-27,Woden,Email,Community hall,3.1,12,Confirmed
+BK10106,2026-05-27,Belconnen,Web form,Community hall,3.6,7,Confirmed
+BK10765,2026-05-27,Gungahlin,Walk-in,Meeting room,0.3,6,Confirmed
+BK10954,2026-05-27,Belconnen,Walk-in,Computer lab,2.0,10,Confirmed
+BK11725,2026-05-27,Belconnen,Email,Meeting room,3.4,13,Confirmed
+BK10111,2026-05-27,Tuggeranong,Email,Meeting room,2.9,8,Confirmed
+BK10277,2026-05-27,Gungahlin,Phone,Meeting room,3.4,13,Confirmed
+BK11497,2026-05-27,Tuggeranong,Phone,Community hall,0.8,8,No-show
+BK11211,2026-05-27,Belconnen,Email,Study pod,2.9,7,Confirmed
+BK10475,2026-05-27,City,Phone,Study pod,2.0,11,Double-booked
+BK10105,2026-05-28,City,Phone,Meeting room,2.8,10,Double-booked
+BK11429,2026-05-28,Tuggeranong,Email,Meeting room,4.5,15,Confirmed
+BK11460,2026-05-28,Woden,Walk-in,Meeting room,1.2,3,Confirmed
+BK10015,2026-05-28,City,Web form,Meeting room,4.2,11,Confirmed
+BK10724,2026-05-28,City,Phone,Study pod,2.5,14,Confirmed
+BK10989,2026-05-28,Belconnen,Email,Community hall,6.0,13,Confirmed
+BK10248,2026-05-28,Tuggeranong,Email,Community hall,2.4,5,Confirmed
+BK10212,2026-05-28,Woden,Email,Study pod,4.9,14,Confirmed
+BK10558,2026-05-29,Woden,Web form,Study pod,2.6,3,Confirmed
+BK10744,2026-05-29,Tuggeranong,Phone,Study pod,3.4,10,Cancelled
+BK11616,2026-05-29,Tuggeranong,Phone,Meeting room,2.6,10,Confirmed
+BK11683,2026-05-29,Belconnen,Phone,Study pod,2.8,12,Confirmed
+BK10070,2026-05-29,City,Phone,Meeting room,2.0,9,Confirmed
+BK11413,2026-05-29,Woden,Phone,Meeting room,2.0,20,Confirmed
+BK11253,2026-05-29,Gungahlin,Walk-in,Community hall,0.3,7,No-show
+BK10260,2026-05-29,Gungahlin,Phone,Study pod,2.1,15,Confirmed
+BK11132,2026-05-29,Belconnen,Phone,Study pod,2.2,10,Confirmed
+BK10134,2026-05-29,Gungahlin,Phone,Study pod,1.7,7,Confirmed
+BK10691,2026-05-29,Gungahlin,Phone,Study pod,4.0,14,Double-booked
+BK10638,2026-05-29,City,Walk-in,Meeting room,0.7,6,Cancelled
+BK11011,2026-05-30,Gungahlin,Phone,Study pod,2.5,10,Confirmed
+BK11259,2026-05-30,Belconnen,Phone,Meeting room,0.4,3,Confirmed
+BK10685,2026-05-30,Gungahlin,Web form,Community hall,3.2,5,Confirmed
+BK10104,2026-05-30,City,Email,Study pod,2.9,11,Confirmed
+BK10715,2026-05-30,City,Phone,Study pod,2.4,13,Confirmed
+BK11283,2026-05-30,City,Phone,Community hall,3.8,17,Confirmed
+BK10483,2026-05-30,City,Web form,Meeting room,2.5,5,Confirmed
+BK10595,2026-05-30,Tuggeranong,Email,Study pod,3.8,13,Confirmed
+BK11577,2026-05-30,Tuggeranong,Phone,Meeting room,2.4,11,Cancelled
+BK10851,2026-05-30,Woden,Phone,Community hall,1.4,13,Confirmed
+BK11086,2026-05-30,Tuggeranong,Phone,Study pod,3.5,16,No-show
+BK11735,2026-05-30,Woden,Email,Meeting room,2.5,7,No-show
+BK10590,2026-05-30,Belconnen,Phone,Study pod,1.8,12,Confirmed
+BK10859,2026-05-30,Woden,Web form,Community hall,2.6,8,Confirmed
+BK10471,2026-05-31,Woden,Web form,Meeting room,2.8,8,No-show
+BK10290,2026-05-31,Gungahlin,Email,Study pod,4.5,10,Confirmed
+BK11748,2026-05-31,Woden,Email,Study pod,4.0,12,Confirmed
+BK10550,2026-05-31,Tuggeranong,Walk-in,Meeting room,2.0,10,Confirmed
+BK11198,2026-05-31,City,Phone,Community hall,2.3,8,Cancelled
+BK10091,2026-05-31,City,Walk-in,Study pod,2.1,7,No-show
+BK10102,2026-05-31,City,Phone,Computer lab,3.2,14,Confirmed
+BK10653,2026-05-31,Belconnen,Phone,Meeting room,2.5,9,Confirmed
+BK11333,2026-05-31,Woden,Web form,Study pod,3.0,9,Confirmed
+BK10427,2026-05-31,City,Email,Study pod,3.9,4,Confirmed
+BK11218,2026-06-01,Woden,Phone,Meeting room,3.0,10,Confirmed
+BK11000,2026-06-01,Tuggeranong,Email,Meeting room,3.7,12,Confirmed
+BK11573,2026-06-01,Tuggeranong,Email,Meeting room,3.8,10,Confirmed
+BK10226,2026-06-01,Gungahlin,Email,Community hall,3.5,5,Confirmed
+BK10335,2026-06-01,Gungahlin,Phone,Community hall,3.1,13,No-show
+BK10836,2026-06-01,City,Web form,Study pod,3.2,8,Double-booked
+BK10165,2026-06-02,City,Web form,Study pod,4.3,9,Cancelled
+BK11425,2026-06-02,City,Web form,Meeting room,2.9,10,Confirmed
+BK10884,2026-06-02,Tuggeranong,Phone,Meeting room,2.3,15,Confirmed
+BK11534,2026-06-02,City,Email,Computer lab,1.9,9,Confirmed
+BK10513,2026-06-02,Woden,Web form,Community hall,0.7,3,Confirmed
+BK10740,2026-06-02,City,Walk-in,Meeting room,2.0,10,Confirmed
+BK10866,2026-06-03,Tuggeranong,Web form,Study pod,2.4,6,Confirmed
+BK11024,2026-06-03,Gungahlin,Phone,Meeting room,2.2,7,Double-booked
+BK11586,2026-06-03,Tuggeranong,Walk-in,Study pod,0.4,13,Confirmed
+BK10148,2026-06-03,Gungahlin,Walk-in,Meeting room,1.3,6,Confirmed
+BK11263,2026-06-03,City,Email,Computer lab,3.0,12,Confirmed
+BK10027,2026-06-03,City,Walk-in,Study pod,0.6,13,Cancelled
+BK10848,2026-06-03,City,Email,Study pod,2.6,12,Confirmed
+BK11230,2026-06-03,Woden,Phone,Meeting room,2.4,14,Confirmed
+BK10481,2026-06-04,City,Phone,Meeting room,2.9,11,Confirmed
+BK11039,2026-06-04,Belconnen,Phone,Meeting room,1.9,8,Confirmed
+BK10552,2026-06-04,City,Walk-in,Study pod,2.6,9,Confirmed
+BK10793,2026-06-04,Woden,Walk-in,Study pod,0.8,3,Confirmed
+BK10301,2026-06-04,Woden,Email,Meeting room,4.0,7,No-show
+BK10432,2026-06-04,City,Email,Community hall,3.0,9,Confirmed
+BK11602,2026-06-04,Tuggeranong,Web form,Community hall,3.0,10,Confirmed
+BK10604,2026-06-04,Gungahlin,Walk-in,Community hall,1.7,11,Confirmed
+BK10037,2026-06-04,Woden,Phone,Community hall,2.8,11,Double-booked
+BK10523,2026-06-04,Gungahlin,Phone,Study pod,1.7,12,Confirmed
+BK10083,2026-06-05,Belconnen,Email,Computer lab,3.3,11,Confirmed
+BK10333,2026-06-05,City,Email,Community hall,3.1,8,Cancelled
+BK10610,2026-06-05,Tuggeranong,Phone,Meeting room,3.8,10,Confirmed
+BK10544,2026-06-05,City,Phone,Meeting room,3.1,13,No-show
+BK10100,2026-06-05,Tuggeranong,Phone,Study pod,2.8,14,Confirmed
+BK10089,2026-06-05,Belconnen,Walk-in,Computer lab,0.4,9,Confirmed
+BK10581,2026-06-05,City,Phone,Study pod,3.3,13,Confirmed
+BK10387,2026-06-05,Belconnen,Phone,Study pod,1.7,14,Confirmed
+BK11015,2026-06-06,Gungahlin,Phone,Computer lab,2.6,17,No-show
+BK10588,2026-06-06,City,Web form,Computer lab,3.7,13,Confirmed
+BK11079,2026-06-06,Tuggeranong,Phone,Community hall,1.9,12,Confirmed
+BK11124,2026-06-06,Gungahlin,Email,Meeting room,3.8,12,No-show
+BK11649,2026-06-06,Gungahlin,Phone,Community hall,3.8,10,Confirmed
+BK11096,2026-06-06,Woden,Phone,Computer lab,3.0,10,Confirmed
+BK10962,2026-06-06,Tuggeranong,Web form,Meeting room,3.7,3,Confirmed
+BK10867,2026-06-06,Belconnen,Phone,Community hall,3.8,11,Confirmed
+BK11658,2026-06-06,Belconnen,Email,Meeting room,3.7,12,No-show
+BK10815,2026-06-06,Gungahlin,Walk-in,Meeting room,2.4,12,Confirmed
+BK11085,2026-06-06,Tuggeranong,Web form,Computer lab,3.2,9,Confirmed
+BK10018,2026-06-06,City,Phone,Community hall,0.5,13,Confirmed
+BK11125,2026-06-07,Woden,Phone,Study pod,1.8,9,Confirmed
+BK11598,2026-06-07,Woden,Walk-in,Study pod,1.7,3,Confirmed
+BK10512,2026-06-07,Gungahlin,Walk-in,Meeting room,3.2,8,Cancelled
+BK10092,2026-06-07,Gungahlin,Walk-in,Community hall,1.2,8,Confirmed
+BK10458,2026-06-07,Tuggeranong,Email,Meeting room,3.4,4,No-show
+BK11023,2026-06-07,Belconnen,Phone,Study pod,2.3,11,Cancelled
+BK11092,2026-06-07,City,Phone,Study pod,1.8,15,No-show
+BK10589,2026-06-07,Belconnen,Email,Meeting room,2.9,13,Cancelled
+BK10360,2026-06-07,Woden,Phone,Study pod,2.9,11,Double-booked
+BK11143,2026-06-07,Woden,Web form,Meeting room,2.7,10,Confirmed
+BK11499,2026-06-07,City,Email,Community hall,3.3,7,No-show
+BK10864,2026-06-07,Tuggeranong,Phone,Computer lab,2.3,13,Confirmed
+BK10722,2026-06-07,Woden,Walk-in,Meeting room,2.1,8,Confirmed
+BK11162,2026-06-08,Woden,Email,Study pod,4.7,11,Confirmed
+BK11547,2026-06-08,City,Phone,Meeting room,2.1,10,Confirmed
+BK11006,2026-06-08,Belconnen,Email,Meeting room,4.1,4,Confirmed
+BK11157,2026-06-08,Belconnen,Email,Community hall,3.7,11,No-show
+BK10881,2026-06-08,Gungahlin,Walk-in,Study pod,1.1,3,Double-booked
+BK10476,2026-06-08,Tuggeranong,Email,Study pod,3.3,11,Confirmed
+BK10649,2026-06-08,Belconnen,Phone,Meeting room,1.3,11,Confirmed
+BK10779,2026-06-08,Woden,Email,Community hall,2.8,10,No-show
+BK11656,2026-06-08,Tuggeranong,Phone,Study pod,3.3,13,Double-booked
+BK10855,2026-06-08,Gungahlin,Email,Computer lab,2.8,12,Confirmed
+BK10559,2026-06-08,City,Phone,Meeting room,3.2,11,Cancelled
+BK10774,2026-06-08,Woden,Walk-in,Meeting room,2.0,7,Confirmed
+BK10296,2026-06-08,Woden,Phone,Meeting room,4.0,10,Double-booked
+BK11149,2026-06-09,City,Phone,Meeting room,2.6,10,Double-booked
+BK10231,2026-06-09,City,Email,Computer lab,3.1,10,Confirmed
+BK11346,2026-06-09,City,Phone,Computer lab,3.8,12,Confirmed
+BK11309,2026-06-09,Woden,Phone,Community hall,2.1,6,Confirmed
+BK11313,2026-06-09,City,Email,Community hall,4.2,13,Confirmed
+BK11551,2026-06-09,City,Walk-in,Study pod,0.8,3,Confirmed
+BK11559,2026-06-09,City,Email,Computer lab,2.9,9,Double-booked
+BK10124,2026-06-09,Tuggeranong,Email,Meeting room,5.9,10,Confirmed
+BK11126,2026-06-09,City,Walk-in,Community hall,0.7,7,Double-booked
+BK10642,2026-06-09,City,Phone,Meeting room,2.3,9,No-show
+BK10145,2026-06-09,Woden,Phone,Computer lab,1.7,7,Confirmed
+BK11041,2026-06-09,City,Email,Study pod,3.0,11,Cancelled
+BK11464,2026-06-09,Woden,Email,Study pod,3.0,4,Confirmed
+BK10150,2026-06-09,Belconnen,Email,Community hall,3.0,14,No-show
+BK10834,2026-06-09,Gungahlin,Walk-in,Meeting room,0.3,3,Confirmed
+BK11400,2026-06-09,City,Web form,Community hall,3.3,5,Confirmed
+BK11588,2026-06-10,Tuggeranong,Phone,Meeting room,2.3,13,Confirmed
+BK11418,2026-06-10,Belconnen,Email,Community hall,3.6,13,Confirmed
+BK10609,2026-06-10,City,Walk-in,Community hall,2.6,8,Confirmed
+BK10005,2026-06-10,Belconnen,Email,Meeting room,4.8,8,Cancelled
+BK11734,2026-06-10,Woden,Email,Meeting room,4.6,12,No-show
+BK11705,2026-06-10,Woden,Phone,Study pod,2.3,18,No-show
+BK11291,2026-06-10,Belconnen,Email,Study pod,2.7,7,Confirmed
+BK10667,2026-06-10,Woden,Phone,Community hall,2.2,11,No-show
+BK10036,2026-06-10,City,Web form,Study pod,1.7,7,Confirmed
+BK11246,2026-06-10,City,Phone,Meeting room,2.6,10,Confirmed
+BK10426,2026-06-11,Woden,Phone,Meeting room,2.5,14,Double-booked
+BK11508,2026-06-11,Belconnen,Phone,Community hall,2.3,13,Confirmed
+BK11279,2026-06-11,Woden,Web form,Meeting room,2.8,4,Confirmed
+BK11213,2026-06-11,Belconnen,Email,Study pod,3.0,13,Confirmed
+BK11324,2026-06-11,Gungahlin,Web form,Meeting room,2.4,8,Double-booked
+BK10491,2026-06-11,City,Walk-in,Community hall,1.6,5,Confirmed
+BK11485,2026-06-11,Gungahlin,Walk-in,Meeting room,2.0,10,Confirmed
+BK11733,2026-06-11,Belconnen,Email,Meeting room,3.4,9,Confirmed
+BK10503,2026-06-11,Woden,Phone,Meeting room,1.9,8,Confirmed
+BK11520,2026-06-11,City,Phone,Computer lab,4.3,6,Confirmed
+BK10828,2026-06-11,Gungahlin,Phone,Study pod,3.0,8,Confirmed
+BK10920,2026-06-12,Woden,Web form,Meeting room,3.2,5,Confirmed
+BK11022,2026-06-12,Tuggeranong,Email,Study pod,3.3,5,No-show
+BK11407,2026-06-13,Gungahlin,Email,Study pod,3.2,8,Confirmed
+BK11657,2026-06-13,Belconnen,Phone,Meeting room,1.6,14,Confirmed
+BK10557,2026-06-13,Belconnen,Email,Study pod,3.0,8,Double-booked
+BK10395,2026-06-13,City,Phone,Study pod,2.3,6,Double-booked
+BK11200,2026-06-13,City,Walk-in,Community hall,1.7,9,Confirmed
+BK11715,2026-06-13,Gungahlin,Email,Meeting room,2.4,7,No-show
+BK11244,2026-06-13,City,Phone,Study pod,2.9,11,Confirmed
+BK10780,2026-06-13,Belconnen,Walk-in,Computer lab,1.4,4,Confirmed
+BK11633,2026-06-14,Belconnen,Phone,Meeting room,2.5,13,Double-booked
+BK11791,2026-06-14,Tuggeranong,Phone,Computer lab,2.5,16,Confirmed
+BK11712,2026-06-14,Gungahlin,Email,Meeting room,2.6,9,Confirmed
+BK11370,2026-06-14,Belconnen,Email,Study pod,2.2,3,Confirmed
+BK10811,2026-06-14,Gungahlin,Phone,Meeting room,0.7,15,No-show
+BK10516,2026-06-14,Belconnen,Email,Study pod,3.2,11,Confirmed
+BK10903,2026-06-14,City,Email,Meeting room,3.8,5,No-show
+BK11140,2026-06-14,Gungahlin,Phone,Meeting room,3.4,6,No-show
+BK11691,2026-06-15,Gungahlin,Web form,Meeting room,2.9,7,Confirmed
+BK11605,2026-06-15,City,Phone,Computer lab,2.8,10,Cancelled
+BK11751,2026-06-15,Tuggeranong,Email,Meeting room,3.0,7,Confirmed
+BK11374,2026-06-15,City,Walk-in,Meeting room,1.6,6,Confirmed
+BK10034,2026-06-15,City,Walk-in,Study pod,0.9,5,Cancelled
+BK10374,2026-06-15,Tuggeranong,Phone,Study pod,3.1,13,Confirmed
+BK11323,2026-06-15,Tuggeranong,Phone,Meeting room,2.1,8,No-show
+BK11003,2026-06-15,Gungahlin,Phone,Study pod,3.6,7,Confirmed
+BK10564,2026-06-15,Belconnen,Email,Computer lab,2.8,7,Confirmed
+BK10361,2026-06-16,Belconnen,Phone,Computer lab,2.1,7,Cancelled
+BK10578,2026-06-16,Belconnen,Email,Meeting room,3.2,16,Double-booked
+BK10047,2026-06-16,City,Walk-in,Meeting room,1.9,14,Confirmed
+BK10363,2026-06-16,Tuggeranong,Web form,Community hall,3.2,10,Cancelled
+BK11388,2026-06-16,City,Phone,Community hall,2.9,8,Confirmed
+BK10388,2026-06-16,Woden,Email,Meeting room,2.5,9,Confirmed
+BK10357,2026-06-16,City,Walk-in,Study pod,0.8,4,Cancelled
+BK10827,2026-06-17,City,Walk-in,Computer lab,1.6,10,Confirmed
+BK10739,2026-06-17,Woden,Walk-in,Study pod,1.2,7,Confirmed
+BK10178,2026-06-17,Woden,Email,Meeting room,3.1,13,Confirmed
+BK11383,2026-06-17,Belconnen,Walk-in,Computer lab,0.3,8,Confirmed
+BK10303,2026-06-17,Gungahlin,Walk-in,Study pod,0.9,6,Cancelled
+BK10094,2026-06-17,Gungahlin,Web form,Meeting room,3.9,3,Confirmed
+BK11556,2026-06-17,City,Email,Meeting room,3.1,12,Confirmed
+BK11303,2026-06-17,City,Phone,Study pod,3.2,13,Confirmed
+BK11470,2026-06-17,Tuggeranong,Email,Meeting room,4.5,10,No-show
+BK11631,2026-06-17,Tuggeranong,Email,Study pod,3.6,6,Confirmed
+BK10591,2026-06-18,Gungahlin,Walk-in,Community hall,0.3,11,Confirmed
+BK10066,2026-06-18,Belconnen,Web form,Community hall,2.7,10,Confirmed
+BK11427,2026-06-18,Belconnen,Phone,Community hall,2.5,9,Confirmed
+BK10344,2026-06-18,Gungahlin,Phone,Meeting room,2.6,12,Confirmed
+BK11731,2026-06-18,Tuggeranong,Email,Study pod,2.9,8,Confirmed
+BK11205,2026-06-18,Woden,Walk-in,Study pod,1.4,9,Confirmed
+BK10219,2026-06-18,Gungahlin,Web form,Meeting room,2.1,3,Double-booked
+BK11314,2026-06-18,Woden,Web form,Study pod,2.3,3,Confirmed
+BK11036,2026-06-18,City,Email,Meeting room,3.9,13,Confirmed
+BK11107,2026-06-19,Woden,Phone,Study pod,3.9,17,Confirmed
+BK11286,2026-06-19,City,Walk-in,Community hall,0.3,8,Confirmed
+BK11389,2026-06-19,City,Phone,Meeting room,1.6,10,No-show
+BK11153,2026-06-19,Belconnen,Walk-in,Meeting room,0.8,6,Cancelled
+BK11568,2026-06-19,Gungahlin,Email,Meeting room,4.3,9,Confirmed
+BK10201,2026-06-19,Tuggeranong,Phone,Study pod,2.9,12,Confirmed
+BK10839,2026-06-19,Belconnen,Walk-in,Meeting room,0.7,4,Confirmed
+BK10842,2026-06-19,Tuggeranong,Phone,Community hall,2.9,16,Confirmed
+BK11707,2026-06-20,Belconnen,Phone,Meeting room,2.7,10,Confirmed
+BK10641,2026-06-20,Gungahlin,Phone,Study pod,3.2,9,Confirmed
+BK11506,2026-06-20,City,Email,Study pod,3.0,11,Cancelled
+BK10323,2026-06-20,Woden,Email,Community hall,3.5,17,Confirmed
+BK11353,2026-06-20,Belconnen,Email,Meeting room,3.0,10,Confirmed
+BK10528,2026-06-20,Woden,Walk-in,Study pod,0.9,14,Confirmed
+BK10942,2026-06-20,Gungahlin,Phone,Community hall,1.3,13,Confirmed
+BK11169,2026-06-20,Belconnen,Email,Community hall,2.7,9,Confirmed
+BK11080,2026-06-21,City,Walk-in,Study pod,1.9,10,Confirmed
+BK10668,2026-06-21,City,Email,Meeting room,3.4,3,Confirmed
+BK10529,2026-06-21,Belconnen,Email,Meeting room,3.8,5,Double-booked
+BK11005,2026-06-21,City,Email,Meeting room,4.8,11,Confirmed
+BK10714,2026-06-21,City,Walk-in,Study pod,1.3,10,Double-booked
+BK10732,2026-06-21,Tuggeranong,Email,Study pod,3.2,11,Confirmed
+BK11529,2026-06-21,City,Walk-in,Meeting room,0.9,16,Confirmed
+BK10152,2026-06-21,Gungahlin,Phone,Meeting room,2.0,11,Confirmed
+BK11102,2026-06-21,Belconnen,Web form,Computer lab,2.5,6,Confirmed
+BK10060,2026-06-21,Woden,Email,Computer lab,2.9,4,Confirmed
+BK10803,2026-06-21,Woden,Email,Meeting room,4.2,15,Confirmed
+BK11563,2026-06-21,Gungahlin,Email,Study pod,4.6,14,No-show
+BK10968,2026-06-21,Belconnen,Email,Study pod,2.5,11,Confirmed
+BK11704,2026-06-21,Belconnen,Phone,Meeting room,1.2,13,No-show
+BK10526,2026-06-22,Woden,Phone,Study pod,2.1,6,Confirmed
+BK10585,2026-06-22,Woden,Phone,Study pod,3.1,11,Confirmed
+BK11181,2026-06-22,Tuggeranong,Phone,Meeting room,2.7,11,Confirmed
+BK10498,2026-06-22,City,Email,Meeting room,3.5,11,Confirmed
+BK10576,2026-06-22,Belconnen,Email,Study pod,1.5,8,Confirmed
+BK10420,2026-06-22,City,Email,Meeting room,2.4,6,Cancelled
+BK10861,2026-06-22,Woden,Phone,Meeting room,1.4,9,Confirmed
+BK11622,2026-06-22,Woden,Phone,Study pod,2.2,5,Confirmed
+BK10023,2026-06-22,Belconnen,Email,Community hall,3.1,8,Confirmed
+BK10263,2026-06-22,Woden,Phone,Study pod,1.8,13,Confirmed
+BK11678,2026-06-22,Tuggeranong,Phone,Meeting room,2.4,12,Confirmed
+BK10437,2026-06-22,City,Email,Community hall,4.1,10,Confirmed
+BK11261,2026-06-22,City,Phone,Computer lab,3.2,11,Confirmed
+BK10451,2026-06-22,Woden,Walk-in,Community hall,1.9,7,Confirmed
+BK11066,2026-06-22,Woden,Walk-in,Study pod,0.3,7,No-show
+BK11532,2026-06-23,Gungahlin,Email,Meeting room,3.8,7,Confirmed
+BK11272,2026-06-23,Woden,Email,Meeting room,3.3,9,Confirmed
+BK10490,2026-06-23,City,Web form,Meeting room,3.5,7,Confirmed
+BK10692,2026-06-23,Tuggeranong,Web form,Meeting room,2.3,12,Confirmed
+BK10469,2026-06-23,Woden,Phone,Study pod,3.5,14,Confirmed
+BK10721,2026-06-23,Belconnen,Email,Study pod,3.3,11,Confirmed
+BK11142,2026-06-23,Woden,Email,Community hall,2.7,10,Confirmed
+BK11515,2026-06-23,City,Phone,Meeting room,2.2,7,Confirmed
+BK11750,2026-06-23,Gungahlin,Web form,Community hall,4.5,12,No-show
+BK10679,2026-06-24,Tuggeranong,Walk-in,Study pod,0.9,7,Confirmed
+BK10381,2026-06-24,City,Phone,Study pod,2.4,7,Confirmed
+BK10763,2026-06-24,City,Phone,Computer lab,3.1,15,No-show
+BK10408,2026-06-24,City,Phone,Study pod,2.4,16,Confirmed
+BK11688,2026-06-24,Gungahlin,Email,Study pod,4.4,7,Confirmed
+BK10180,2026-06-24,City,Phone,Computer lab,2.8,9,Confirmed
+BK10285,2026-06-24,City,Walk-in,Community hall,1.5,8,Confirmed
+BK11442,2026-06-24,City,Walk-in,Meeting room,2.1,16,Confirmed
+BK11765,2026-06-24,City,Walk-in,Community hall,0.3,10,No-show
+BK10347,2026-06-24,Woden,Phone,Study pod,2.6,11,Confirmed
+BK10318,2026-06-24,Belconnen,Email,Study pod,3.5,5,Confirmed
+BK10753,2026-06-24,City,Phone,Community hall,2.0,11,Cancelled
+BK11446,2026-06-24,City,Walk-in,Meeting room,0.3,8,No-show
+BK11108,2026-06-25,Tuggeranong,Phone,Study pod,2.0,9,No-show
+BK10080,2026-06-25,City,Web form,Study pod,2.8,7,No-show
+BK10935,2026-06-25,City,Phone,Meeting room,3.3,12,Cancelled
+BK11680,2026-06-25,Woden,Phone,Meeting room,2.3,17,Double-booked
+BK10925,2026-06-26,Woden,Phone,Study pod,3.5,11,Confirmed
+BK10570,2026-06-26,Tuggeranong,Web form,Meeting room,2.9,8,Cancelled
+BK10964,2026-06-26,City,Email,Meeting room,3.5,11,Cancelled
+BK10382,2026-06-26,Woden,Email,Study pod,3.2,16,Confirmed
+BK10693,2026-06-26,City,Phone,Study pod,3.2,9,Double-booked
+BK11420,2026-06-26,Tuggeranong,Phone,Study pod,3.0,15,Double-booked
+BK10639,2026-06-26,Woden,Email,Community hall,2.2,11,Double-booked
+BK10762,2026-06-26,City,Walk-in,Meeting room,0.7,6,Confirmed
+BK10948,2026-06-26,City,Phone,Study pod,2.6,15,No-show
+BK11726,2026-06-26,City,Email,Study pod,4.0,7,Confirmed
+BK10670,2026-06-27,Tuggeranong,Phone,Community hall,2.1,11,Confirmed
+BK11783,2026-06-27,City,Email,Meeting room,4.1,5,Confirmed
+BK10292,2026-06-27,Belconnen,Walk-in,Meeting room,1.3,5,Confirmed
+BK10447,2026-06-27,Gungahlin,Phone,Community hall,2.4,9,Double-booked
+BK11294,2026-06-27,City,Email,Community hall,2.5,11,Confirmed
+BK10775,2026-06-27,Belconnen,Web form,Community hall,2.9,10,Confirmed
+BK10339,2026-06-27,Woden,Phone,Meeting room,2.0,9,Confirmed
+BK11268,2026-06-27,Belconnen,Phone,Meeting room,2.0,15,Confirmed
+BK11439,2026-06-27,Gungahlin,Phone,Community hall,1.7,12,Cancelled
+BK10450,2026-06-28,City,Walk-in,Meeting room,2.2,10,Confirmed
+BK10750,2026-06-28,Gungahlin,Phone,Study pod,1.4,7,Confirmed
+BK11447,2026-06-28,Gungahlin,Walk-in,Study pod,1.2,16,Confirmed
+BK10273,2026-06-28,Tuggeranong,Walk-in,Study pod,0.3,5,Confirmed
+BK10194,2026-06-28,Tuggeranong,Email,Meeting room,2.8,12,Confirmed
+BK11082,2026-06-28,Tuggeranong,Walk-in,Meeting room,2.1,15,Confirmed
+BK11375,2026-06-28,Belconnen,Phone,Study pod,2.2,18,Confirmed
+BK10683,2026-06-28,Woden,Phone,Study pod,3.3,9,Double-booked
+BK11053,2026-06-28,Gungahlin,Web form,Meeting room,3.3,7,Confirmed
+BK10682,2026-06-28,Tuggeranong,Phone,Meeting room,2.8,15,Cancelled
+BK11222,2026-06-28,Belconnen,Phone,Meeting room,3.1,11,Confirmed
+BK10514,2026-06-28,City,Phone,Meeting room,2.5,10,No-show
+BK10648,2026-06-28,Gungahlin,Phone,Computer lab,2.9,13,No-show
+BK10336,2026-06-29,Woden,Phone,Meeting room,2.2,14,Confirmed
+BK11368,2026-06-29,Tuggeranong,Walk-in,Meeting room,1.1,6,Confirmed
+BK10852,2026-06-29,Belconnen,Web form,Study pod,2.2,9,Confirmed
+BK10465,2026-06-29,Gungahlin,Email,Meeting room,4.7,11,Confirmed
+BK11209,2026-06-29,Gungahlin,Phone,Study pod,1.5,9,Confirmed
+BK10608,2026-06-29,Woden,Phone,Study pod,1.6,14,Confirmed
+BK11242,2026-06-29,City,Walk-in,Community hall,1.1,3,Confirmed
+BK11376,2026-06-29,Woden,Email,Study pod,4.6,14,Confirmed
+BK10199,2026-06-29,Belconnen,Phone,Community hall,3.1,12,Confirmed
+BK10502,2026-06-29,Tuggeranong,Web form,Community hall,2.5,5,Double-booked
+BK10998,2026-06-29,City,Phone,Meeting room,3.1,10,Confirmed
+BK11699,2026-06-29,Gungahlin,Web form,Computer lab,1.7,3,Confirmed
+BK10416,2026-06-30,City,Email,Community hall,3.9,9,Confirmed
+BK11566,2026-06-30,Belconnen,Walk-in,Study pod,0.3,3,Confirmed
+BK10207,2026-06-30,City,Phone,Study pod,3.2,10,Confirmed
+BK10860,2026-06-30,Gungahlin,Phone,Study pod,2.5,12,Double-booked
+BK11232,2026-06-30,Woden,Web form,Study pod,2.3,6,Confirmed
+BK10958,2026-06-30,Tuggeranong,Phone,Meeting room,2.9,5,Confirmed
+BK10403,2026-06-30,Gungahlin,Phone,Community hall,2.4,14,No-show
+BK11225,2026-06-30,Woden,Phone,Computer lab,2.4,18,Confirmed
+BK10796,2026-06-30,Gungahlin,Phone,Computer lab,3.6,5,No-show
+BK10354,2026-06-30,Woden,Phone,Meeting room,3.2,12,Confirmed
+BK10045,2026-06-30,Gungahlin,Phone,Meeting room,2.2,9,Confirmed
+BK10063,2026-06-30,Belconnen,Phone,Community hall,3.4,11,Confirmed
+BK11249,2026-07-01,City,Phone,Computer lab,2.0,17,Double-booked
+BK11474,2026-07-01,Gungahlin,Phone,Computer lab,2.9,13,Double-booked
+BK10324,2026-07-01,Belconnen,Phone,Study pod,1.8,13,No-show
+BK10946,2026-07-01,Belconnen,Phone,Community hall,3.6,15,Confirmed
+BK10440,2026-07-01,Belconnen,Phone,Community hall,2.6,15,Confirmed
+BK11648,2026-07-01,Woden,Phone,Computer lab,1.9,10,Confirmed
+BK10011,2026-07-01,City,Walk-in,Study pod,1.4,3,Confirmed
+BK11796,2026-07-01,Belconnen,Walk-in,Community hall,0.3,11,Confirmed
+BK10850,2026-07-02,Tuggeranong,Email,Computer lab,3.8,8,Double-booked
+BK10593,2026-07-02,Belconnen,Walk-in,Meeting room,0.6,7,Confirmed
+BK11745,2026-07-02,Belconnen,Web form,Meeting room,4.2,5,Confirmed
+BK11675,2026-07-02,City,Email,Computer lab,2.6,9,Confirmed
+BK10140,2026-07-02,Gungahlin,Phone,Meeting room,1.9,10,Confirmed
+BK11380,2026-07-02,Belconnen,Email,Meeting room,4.8,9,No-show
+BK10913,2026-07-02,Tuggeranong,Phone,Meeting room,3.1,10,Confirmed
+BK11197,2026-07-02,Belconnen,Email,Computer lab,4.4,8,Confirmed
+BK10893,2026-07-02,City,Email,Study pod,1.7,7,Confirmed
+BK11569,2026-07-03,Gungahlin,Phone,Meeting room,2.5,11,Confirmed
+BK11245,2026-07-03,Tuggeranong,Web form,Meeting room,1.8,3,Confirmed
+BK11392,2026-07-03,Gungahlin,Email,Study pod,3.1,9,Confirmed
+BK11227,2026-07-03,Gungahlin,Phone,Meeting room,1.7,11,Confirmed
+BK11706,2026-07-03,Tuggeranong,Email,Meeting room,2.8,3,Confirmed
+BK11746,2026-07-03,Belconnen,Walk-in,Computer lab,0.6,9,Confirmed
+BK11456,2026-07-03,Tuggeranong,Email,Study pod,4.0,4,Confirmed
+BK10771,2026-07-03,Belconnen,Email,Community hall,4.5,5,Confirmed
+BK11202,2026-07-03,Gungahlin,Walk-in,Meeting room,1.1,7,Confirmed
+BK10554,2026-07-03,City,Phone,Community hall,3.9,7,Confirmed
+BK11081,2026-07-04,Gungahlin,Phone,Meeting room,2.3,11,Confirmed
+BK11625,2026-07-04,Woden,Phone,Meeting room,2.5,14,Confirmed
+BK10346,2026-07-04,Belconnen,Email,Meeting room,1.8,6,Confirmed
+BK11619,2026-07-04,Belconnen,Phone,Meeting room,2.8,13,Confirmed
+BK10355,2026-07-04,Belconnen,Walk-in,Computer lab,1.3,4,Cancelled
+BK10264,2026-07-04,City,Phone,Study pod,2.3,8,Confirmed
+BK11087,2026-07-04,City,Email,Meeting room,4.7,5,Confirmed
+BK10144,2026-07-04,City,Phone,Meeting room,2.2,11,Confirmed
+BK10510,2026-07-05,Belconnen,Walk-in,Meeting room,0.3,9,Confirmed
+BK11335,2026-07-05,Belconnen,Walk-in,Meeting room,0.9,12,Confirmed
+BK11345,2026-07-05,City,Phone,Computer lab,1.7,8,Confirmed
+BK11055,2026-07-05,Belconnen,Web form,Community hall,2.5,11,No-show
+BK10690,2026-07-05,City,Phone,Study pod,2.5,9,Confirmed
+BK11168,2026-07-05,Woden,Phone,Study pod,2.5,3,Confirmed
+BK10809,2026-07-05,City,Phone,Meeting room,2.0,10,Confirmed
+BK11421,2026-07-05,Gungahlin,Phone,Meeting room,0.5,13,Confirmed
+BK11116,2026-07-05,Belconnen,Phone,Study pod,2.9,14,Confirmed
+BK10400,2026-07-05,Tuggeranong,Phone,Study pod,1.8,7,Confirmed
+BK10819,2026-07-05,Gungahlin,Walk-in,Meeting room,3.1,6,No-show
+BK11558,2026-07-05,Tuggeranong,Phone,Community hall,1.7,10,Double-booked
+BK10160,2026-07-05,Belconnen,Web form,Study pod,1.7,5,Confirmed
