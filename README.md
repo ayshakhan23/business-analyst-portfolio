@@ -2,6 +2,8 @@
 
 **Author:** Aysha Ijaz Khan · Canberra, ACT · [ayshakhan23@gmail.com](mailto:ayshakhan23@gmail.com)
 
+### 🔗 [Open the live interactive dashboard](https://business-analyst-portfolio-nnacfiknejzut3dbn8tb8m.streamlit.app/)
+
 This repository is an end-to-end **business analysis case study**. It shows how I take a business problem from discovery to a tested, adopted solution, producing the artefacts a Business Analyst delivers on a real project.
 
 > **Note:** The organisation, data and stakeholders are **fictional** and were created for this portfolio. The methods, templates and analysis are the same ones I have used on real digital transformation projects.
@@ -26,6 +28,8 @@ The library asked for a business analysis to answer one question: **should we mo
 ![Days to confirm by channel](images/days_to_confirm_by_channel.png)
 
 ## Interactive dashboard
+
+**Live app:** [https://business-analyst-portfolio-nnacfiknejzut3dbn8tb8m.streamlit.app/](https://business-analyst-portfolio-nnacfiknejzut3dbn8tb8m.streamlit.app/)
 
 An interactive Streamlit dashboard lets you filter the booking data by branch, channel and room type, and test the business case with a "what if" slider for how many bookings move to self-service.
 
