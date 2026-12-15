@@ -25,6 +25,15 @@ The library asked for a business analysis to answer one question: **should we mo
 
 ![Days to confirm by channel](images/days_to_confirm_by_channel.png)
 
+## Interactive dashboard
+
+An interactive Streamlit dashboard lets you filter the booking data by branch, channel and room type, and test the business case with a "what if" slider for how many bookings move to self-service.
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
 ## What's in this repository
 
 | # | Artefact | What it shows |
@@ -35,7 +44,7 @@ The library asked for a business analysis to answer one question: **should we mo
 | 4 | [Business requirements (BRD)](docs/04-business-requirements.md) | Functional and non-functional requirements, including accessibility (WCAG 2.2 AA) and privacy |
 | 5 | [User stories & acceptance criteria](docs/05-user-stories.md) | Epics, user stories in Given/When/Then format, MoSCoW priorities |
 | 6 | [Requirements traceability matrix](docs/06-traceability-matrix.csv) | Objective → requirement → user story → test case |
-| 7 | [Data analysis](analysis/findings.md) | Python analysis of booking data to build the evidence base |
+| 7 | [Data analysis](analysis/findings.md) and [interactive dashboard](streamlit_app.py) | Python and Streamlit analysis of booking data to build the evidence base |
 | 8 | [UAT test plan & test cases](docs/07-uat-test-plan.md) | Entry/exit criteria, test cases, defect process |
 | 9 | [Change, training & benefits tracking](docs/08-change-and-benefits.md) | Change impact, training plan, benefits realisation measures |
 
@@ -44,7 +53,7 @@ The library asked for a business analysis to answer one question: **should we mo
 - **Elicitation:** interviews, workshops, observation, document analysis, surveys
 - **Process analysis:** current-state and future-state mapping, pain points, gap analysis
 - **Requirements:** BRD, user stories, acceptance criteria, MoSCoW, traceability
-- **Data analysis:** Python (pandas, matplotlib) to quantify problems and estimate benefits
+- **Data analysis:** Python (pandas, matplotlib, Plotly) and an interactive Streamlit dashboard to quantify problems and estimate benefits
 - **Business case:** options analysis, cost/benefit, risks, recommendation
 - **Delivery:** Agile backlog, UAT, change management, benefits realisation
 - **Standards:** BABOK-aligned techniques, WCAG 2.2 accessibility, Australian Privacy Principles

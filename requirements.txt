@@ -2,3 +2,5 @@ pandas
 matplotlib
 tabulate
 numpy
+streamlit
+plotly
